@@ -1,6 +1,6 @@
 import React, { useState, useSyncExternalStore } from "react";
 import { motion } from "framer-motion";
-import { Zap, TrendingUp, Bot, Pause, Play } from "lucide-react";
+import { Zap, TrendingUp, Bot, Pause, Play, ArrowDown } from "lucide-react";
 import HeroNetwork from "./HeroNetwork";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
@@ -106,6 +106,16 @@ const HeartbeatHero = () => {
             >
               Calculate Your Potential ROI
             </Link>
+          </motion.div>
+
+          <motion.div {...enter(0.55, 0)} className="mt-5">
+            <a
+              href="#walkthrough-heading"
+              className="inline-flex items-center gap-2 text-sm text-navy-foreground/70 underline underline-offset-4 decoration-navy-foreground/30 hover:text-navy-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-4 focus-visible:ring-offset-navy rounded-sm"
+            >
+              See a sample inquiry in action
+              <ArrowDown className="h-4 w-4" aria-hidden="true" />
+            </a>
           </motion.div>
 
         </div>

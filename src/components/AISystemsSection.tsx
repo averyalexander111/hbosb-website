@@ -1,89 +1,63 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { Magnet, Send, Mic, Workflow, LineChart, PhoneOutgoing, ArrowRight } from "lucide-react";
-import { Link } from "react-router-dom";
+import { Globe, MessageSquare, Workflow } from "lucide-react";
 
 const services = [
-  { icon: Magnet, title: "AI Lead Capture", desc: "Smart intake forms and AI chat systems that help organize appropriate visitor inquiries." },
-  { icon: Send, title: "Automated Follow-Ups", desc: "Email and SMS workflows that nurture leads and move them toward action." },
-  { icon: Mic, title: "AI Voice Systems (Separately Scoped)", desc: "Voice intake and call handling require a separate review of architecture, cost, compliance, and delivery readiness. Not included in the standard AI Lead Conversion System." },
-  { icon: Workflow, title: "Automation Infrastructure", desc: "Workflow systems connecting your tools to eliminate bottlenecks and accelerate output." },
-  { icon: LineChart, title: "Analytics & Reporting", desc: "Available system data can support performance reviews and practical operational improvements." },
-  { icon: PhoneOutgoing, title: "AI Outbound & Lead Reactivation", desc: "When separately approved and supported, outbound workflows can help re-engage appropriate new and existing leads." },
+  {
+    icon: Globe,
+    title: "Websites & Inquiry Forms",
+    desc: "We build websites and inquiry forms that help customers understand your services and get in touch.",
+    accent: "bg-primary text-primary-foreground",
+  },
+  {
+    icon: MessageSquare,
+    title: "Lead Response & CRM",
+    desc: "We connect inquiry response, missed-call follow-up, and lead tracking so your team can see who needs attention and what happens next.",
+    accent: "bg-navy text-navy-foreground",
+  },
+  {
+    icon: Workflow,
+    title: "Workflow Automation & Reporting",
+    desc: "We connect the tools your team uses, organize handoffs, and bring available system data into reports you can review.",
+    accent: "bg-primary/10 text-primary",
+  },
 ];
 
-const AISystemsSection = () => {
-  return (
-    <section className="py-20 bg-background">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <motion.div
+const AISystemsSection = () => (
+  <section className="bg-background py-14 sm:py-16 lg:py-20" aria-labelledby="capabilities-heading">
+    <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-6xl mx-auto">
+        <motion.h2
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-80px" }}
-          transition={{ duration: 0.5 }}
-          className="text-center max-w-3xl mx-auto mb-14"
+          viewport={{ once: true }}
+          transition={{ duration: 0.4 }}
+          id="capabilities-heading"
+          className="section-title text-foreground mb-8 sm:mb-10"
         >
-          <h2 className="section-title text-foreground">What We Can Help You Manage</h2>
-          <p className="section-subtitle mx-auto">
-            We select the right mix of capabilities for your business, with scope confirmed before implementation.
-          </p>
-        </motion.div>
-
-        <motion.div
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: "-80px" }}
-          variants={{
-            hidden: {},
-            visible: { transition: { staggerChildren: 0.1 } },
-          }}
-          className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto"
-        >
-          {services.map((s) => (
+          What We Build and Manage
+        </motion.h2>
+        <div className="border-t border-foreground/15">
+          {services.map((service, index) => (
             <motion.div
-              key={s.title}
-              variants={{
-                hidden: { opacity: 0, scale: 0.9 },
-                visible: { opacity: 1, scale: 1, transition: { duration: 0.4, ease: "easeOut" } },
-              }}
-              className="group p-8 rounded-2xl bg-card border border-border hover:shadow-elegant-hover hover:-translate-y-1 transition-[box-shadow,transform] duration-300"
+              key={service.title}
+              initial={{ opacity: 0, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.4, delay: index * 0.06 }}
+              className="grid grid-cols-[3rem_minmax(0,1fr)] md:grid-cols-[3rem_minmax(0,0.9fr)_minmax(0,1.1fr)] gap-x-5 gap-y-2 sm:gap-x-7 py-6 sm:py-8 border-b border-foreground/15 items-start md:items-center"
             >
-              <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-5 group-hover:bg-primary/20 transition-colors">
-                <s.icon className="w-6 h-6 text-primary" />
-              </div>
-              <h3 className="text-lg font-semibold text-foreground mb-2">{s.title}</h3>
-              <p className="text-sm text-muted-foreground leading-relaxed">{s.desc}</p>
+              <span className={`row-span-2 md:row-span-1 flex h-12 w-12 items-center justify-center rounded-lg ${service.accent}`}>
+                <service.icon className="h-6 w-6" aria-hidden="true" />
+              </span>
+              <h3 className="text-xl sm:text-2xl font-semibold text-foreground leading-snug">{service.title}</h3>
+              <p className="col-start-2 md:col-start-3 text-base text-muted-foreground leading-relaxed">{service.desc}</p>
             </motion.div>
           ))}
-        </motion.div>
-
-        <motion.div
-          initial={{ opacity: 0, scale: 0.95 }}
-          whileInView={{ opacity: 1, scale: 1 }}
-          viewport={{ once: true, margin: "-80px" }}
-          transition={{ duration: 0.5 }}
-          className="mt-12 md:mt-16 max-w-5xl mx-auto bg-navy rounded-3xl p-8 md:p-12 relative overflow-hidden border border-navy-foreground/10"
-        >
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] bg-primary/8 rounded-full blur-3xl pointer-events-none" />
-          <div className="relative z-10 text-center">
-            <h3 className="text-2xl md:text-3xl lg:text-[2.5rem] font-bold text-navy-foreground mb-5 max-w-5xl mx-auto leading-tight lg:whitespace-nowrap">
-              Every Lead Needs a Clear Path to Conversion
-            </h3>
-            <p className="text-base md:text-lg text-navy-foreground/70 mb-8 max-w-[880px] mx-auto leading-relaxed">
-              Your leads may come from phone calls, forms, landing pages, reviews, or multiple listings. We connect the right systems around that flow, including missed-call response, call handling support, outbound follow-up, review communication, CRM pipelines, and website or landing page support when needed.
-            </p>
-            <Link
-              to="/assessment"
-              className="inline-flex items-center gap-2 px-10 py-4 bg-primary text-primary-foreground rounded-lg text-base font-semibold border-glow-spin hover:shadow-[0_0_40px_hsl(var(--primary)/0.4)] hover:scale-[1.03] transition-[transform] duration-300"
-            >
-              Start Your Free Assessment
-              <ArrowRight className="w-5 h-5" />
-            </Link>
-          </div>
-        </motion.div>
+        </div>
       </div>
-    </section>
-  );
-};
+    </div>
+  </section>
+);
 
 export default AISystemsSection;

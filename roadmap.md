@@ -1,5 +1,9 @@
 # Roadmap
 
+## Homepage capability and example consolidation (preview only)
+- [x] Streamline homepage capabilities, product introduction, and getting started; retain protected content and other routes
+- [x] Verify rendered mobile/desktop order, links, motion, and overflow; confirm automatic build; do not publish
+
 ## Homepage illustrative walkthrough (preview only)
 - [x] Add SystemWalkthroughSection after AILeadResponseSection; verify 390/890/1280; do not publish
 

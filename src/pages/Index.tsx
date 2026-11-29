@@ -6,11 +6,8 @@ import SEOHead from "@/components/SEOHead";
 import ScrollToTopButton from "@/components/ScrollToTopButton";
 import { lazyWithReload } from "@/lib/lazyWithReload";
 
-const ProblemSection = lazyWithReload(() => import("@/components/ProblemSection"));
-const AIOperatingSystem = lazyWithReload(() => import("@/components/AIOperatingSystem"));
 const AISystemsSection = lazyWithReload(() => import("@/components/AISystemsSection"));
 
-const ResultsSection = lazyWithReload(() => import("@/components/ResultsSection"));
 const ImplementationSection = lazyWithReload(() => import("@/components/ImplementationSection"));
 const TechnologyCarousel = lazyWithReload(() => import("@/components/TechnologyCarousel"));
 const TestimonialsSection = lazyWithReload(() => import("@/components/TestimonialsSection"));
@@ -39,13 +36,9 @@ const Index = () => {
       <HeartbeatNavbar />
       <main>
         <HeartbeatHero />
-        <Suspense fallback={<Loader />}><ProblemSection /></Suspense>
-        <Suspense fallback={<Loader />}><AILeadResponseSection /></Suspense>
-        <Suspense fallback={<Loader />}><SystemWalkthroughSection /></Suspense>
-        <Suspense fallback={<Loader />}><AIOperatingSystem /></Suspense>
         <Suspense fallback={<Loader />}><AISystemsSection /></Suspense>
-        
-        <Suspense fallback={<Loader />}><ResultsSection /></Suspense>
+        <Suspense fallback={<Loader />}><AILeadResponseSection /></Suspense>
+        <Suspense fallback={<Loader />}><SystemWalkthroughSection showAssessmentCTA={false} /></Suspense>
         <Suspense fallback={<Loader />}><ImplementationSection /></Suspense>
         <Suspense fallback={<Loader />}><TechnologyCarousel /></Suspense>
         <Suspense fallback={<Loader />}><TestimonialsSection /></Suspense>
