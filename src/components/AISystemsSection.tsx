@@ -19,6 +19,10 @@ const services = [
     icon: Workflow,
     title: "Workflow Automation & Reporting",
     desc: "We connect the tools your team uses, organize handoffs, and bring available system data into reports you can review.",
+    callout: {
+      heading: "Need inbound or outbound AI calling?",
+      desc: "We can review and scope AI voice for answering incoming calls or making outbound calls as part of a broader implementation.",
+    },
     accent: "bg-primary/10 text-primary",
   },
 ];
@@ -51,7 +55,15 @@ const AISystemsSection = () => (
                 <service.icon className="h-6 w-6" aria-hidden="true" />
               </span>
               <h3 className="text-xl sm:text-2xl font-semibold text-foreground leading-snug">{service.title}</h3>
-              <p className="col-start-2 md:col-start-3 text-base text-muted-foreground leading-relaxed">{service.desc}</p>
+              <div className="col-start-2 md:col-start-3 text-base text-muted-foreground leading-relaxed">
+                <p>{service.desc}</p>
+                {service.callout && (
+                  <div className="mt-4 text-sm leading-relaxed">
+                    <h4 className="font-semibold text-foreground">{service.callout.heading}</h4>
+                    <p className="mt-1">{service.callout.desc}</p>
+                  </div>
+                )}
+              </div>
             </motion.div>
           ))}
         </div>

@@ -21,7 +21,7 @@ const AILeadResponseSection = () => (
         </div>
         <div>
           <p className="text-base sm:text-lg leading-relaxed text-navy-foreground/75">
-            We connect new inquiries, missed-call follow-up, team alerts, and lead tracking in one managed system. Your team can see each lead’s owner and next step, while handling the conversations and decisions.
+            We build and manage the workflow from first inquiry through follow-up. Your team can see who needs a response, who owns it, and what to do next. Your people handle the calls and customer decisions.
           </p>
           <Link
             to="/leads"
