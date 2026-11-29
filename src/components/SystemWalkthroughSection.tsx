@@ -111,7 +111,7 @@ const SystemWalkthroughSection = ({
             {heading}
           </h2>
           <p className={`mt-5 text-lg ${isNavy ? "text-navy-foreground/70" : "text-muted-foreground"}`}>
-            Using a sample restoration-business website inquiry, here is one example of how approved intake, acknowledgment, internal notification, and lead tracking can connect.
+            A customer sends a request while your crew is out on a job. Who sees it, and who follows up? Follow a sample inquiry from a restoration company’s website to the team member responsible for the next step.
           </p>
         </div>
 

@@ -55,6 +55,16 @@ const AISystemsSection = () => (
             </motion.div>
           ))}
         </div>
+        <p className="mt-6 text-base text-muted-foreground leading-relaxed">
+          Need a website or help connecting the tools you already use?{" "}
+          <a
+            href="#consultation"
+            className="font-medium text-primary underline underline-offset-4 hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background rounded-sm"
+          >
+            Get in touch
+          </a>
+          .
+        </p>
       </div>
     </div>
   </section>

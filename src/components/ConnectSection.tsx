@@ -6,7 +6,7 @@ const ConnectSection = React.memo(() => {
   return (
     <section
       id="consultation"
-      className="relative overflow-hidden py-24 bg-background"
+      className="relative overflow-hidden py-24 bg-background scroll-mt-28"
     >
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-4xl mx-auto">
@@ -14,21 +14,8 @@ const ConnectSection = React.memo(() => {
             <h2 className="text-3xl md:text-4xl font-bold mb-4 text-foreground">
               Connect with Us
             </h2>
-            <p className="text-lg text-muted-foreground max-w-3xl mx-auto mb-4">
-              Learn how we can help your business capture, respond to, and
-              convert more opportunities.
-            </p>
-            <p className="text-lg text-muted-foreground max-w-3xl mx-auto mb-4">
-              At{" "}
-              <span className="whitespace-nowrap">
-                Heartbeat of South&nbsp;Bay
-              </span>
-              , we design custom AI systems tailored to your workflows,
-              improving client intake, follow-up, and reporting.
-            </p>
             <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-              The goal is more consistent response, smoother operations, and
-              clearer operating visibility into how your system is performing.
+              Tell us a little about your business, what you need, and what you’re using today.
             </p>
           </div>
 
