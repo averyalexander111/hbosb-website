@@ -66,26 +66,22 @@ const implementationScope = [
   "CRM stages and basic lead-status visibility",
   "Workflow configuration and testing",
   "System launch",
-  "One operational handoff and training session",
+  "Documented operational handoff and one training session so your team can run the system",
 ];
 
 const managementScope = [
-  "Monitoring included workflows and integrations",
-  "Troubleshooting and repairing HBOSB-managed configuration",
-  "Maintaining existing automations as supported platforms change",
-  "Reviewing available lead-response, follow-up, booking, and outcome data",
-  "Identifying practical opportunities for improvement",
-  "One formal system and performance review each month",
-  "Up to two minor modifications per month within the existing system",
+  "Monitoring the installed workflows and supported integrations",
+  "Business-hours troubleshooting",
+  "Routine fixes within a written support allowance",
 ];
 
 const clientResponsibilities = [
-  "Providing the access required to build and manage the system",
+  "Providing the access required for implementation and any elected maintenance",
   "Providing accurate hours, services, and booking rules",
   "Approving messaging and escalation rules",
   "Maintaining a responsible internal point of contact",
   "Responding to opportunities that require human attention",
-  "Making sales and customer decisions",
+  "Handling customer conversations, bookings, dispatch, and sales decisions",
   "Fulfilling the service that is sold",
   "Maintaining the capacity to serve the work that comes in",
   "Informing HBOSB of material changes to process, personnel, or lead sources",
@@ -116,17 +112,18 @@ const separatelyScoped = [
   "Additional locations",
   "Material multi-listing configurations",
   "More than three inbound lead sources",
-  "Additional integrations",
+  "Complex, new, or additional integrations beyond standard scope",
   "CRM migrations",
   "Extensive custom CRM development",
   "Custom API development",
   "Advanced dashboards or business intelligence",
   "Large outbound or reactivation campaigns",
   "Major website development",
-  "New workflow families",
+  "Material changes or new workflow families",
   "Live AI voice systems",
   "After-hours human dispatch",
   "Material redesign of a client business process",
+  "Ad management and media spend",
 ];
 
 const goodFit = [
@@ -152,11 +149,11 @@ const poorFit = [
 const faqs = [
   {
     q: "What does the system actually do?",
-    a: "It gives your business a managed structure for handling inbound inquiries. Approved lead sources feed a CRM pipeline, the system can acknowledge new inquiries and notify the right people, approved SMS and email workflows support consistent follow-up, missed-call recovery can run where it is part of the implementation, and lead status stays visible so opportunities are not lost between steps.",
+    a: "It gives your business a structured system for handling inbound inquiries. Approved lead sources feed a CRM pipeline, the system can acknowledge new inquiries and notify the right people, approved SMS and email workflows support consistent follow-up, missed-call recovery can run where it is part of the implementation, and lead status stays visible so opportunities are not lost between steps. The $2,497 one-time standard implementation includes documented handoff and training so your team can run it. Maintenance is optional.",
   },
   {
     q: "Does this replace my staff?",
-    a: "No. The system supports how inquiries are handled. Sales conversations, customer decisions, escalations, customer service, and fulfillment remain with your team.",
+    a: "No. The system supports how inquiries are handled. Customer conversations, bookings, dispatch, sales decisions, escalations, customer service, and fulfillment remain with your team.",
   },
   {
     q: "Does HBOSB guarantee every lead is contacted instantly?",
@@ -171,16 +168,16 @@ const faqs = [
     a: "No. The system does not provide staffed emergency dispatch or continuous human answering.",
   },
   {
-    q: "What does the $1,497 monthly management include?",
-    a: "Monitoring of the included workflows and integrations, troubleshooting and repair of HBOSB-managed configuration, maintaining existing automations as supported platforms change, reviewing available response, follow-up, booking and outcome data, identifying practical improvements, one formal system and performance review each month, and up to two minor modifications per month within the existing system.",
+    q: "What does optional System Maintenance include at $499/month?",
+    a: "If elected, optional System Maintenance covers monitoring the installed workflows and supported integrations, business-hours troubleshooting, and routine fixes within a written support allowance. It starts at documented production go-live, or the agreed support start if added later. It does not include daily customer handling, formal monthly strategy reviews, ongoing optimization, or two monthly modifications.",
   },
   {
-    q: "What counts as a minor modification?",
-    a: "A refinement inside the system that already exists: message wording, timing, routing, fields, or a small workflow adjustment. Unused modifications do not roll over. A new workflow, new location, new integration, new business process, or a materially expanded or redesigned system is scoped separately.",
+    q: "Do we have to elect maintenance?",
+    a: "No. The $2,497 one-time implementation includes documented handoff and training so your team can run the defined standard setup. Optional System Maintenance is $499/month only if elected. Extra locations, migrations, complex or new integrations, material changes or new workflows, live AI voice, and ad management or media spend are quoted separately.",
   },
   {
     q: "Are software and usage charges included?",
-    a: "Not automatically. Third-party software and usage-based charges are separate unless a written proposal includes a stated allowance. Examples include SMS and MMS, phone numbers, voice usage, AI and model usage, transcription, premium software features, external subscriptions, and data or enrichment services.",
+    a: "No. Software subscriptions, approved integration tool charges, phone, messaging, and AI usage are separate and confirmed before launch. This also applies if you elect optional System Maintenance.",
   },
   {
     q: "We have several locations or Google Business Profile listings. Does that change anything?",
@@ -192,7 +189,7 @@ const faqs = [
   },
   {
     q: "Can we begin with a pilot?",
-    a: "Some engagements may be structured as a controlled paid deployment. A pilot documents scope, starting conditions, responsibilities, success measures, and a review point. It is not an automatic price change or an outcome promise.",
+    a: "Some engagements may be structured as a controlled paid deployment. A pilot documents scope, starting conditions, responsibilities, success measures, and a review point. Standard pricing is $2,497 one-time for the defined one-location setup, with $499/month System Maintenance only if elected, unless different terms are explicitly approved in writing. A pilot is not an automatic price change or an outcome promise.",
   },
 ];
 
@@ -211,7 +208,7 @@ const AILeadResponseSystem = () => {
       <main className="bg-background">
         <SEOHead
           title="AI Lead Conversion System | Heartbeat of South Bay"
-          description="A managed lead-response system for service businesses: structured intake, approved follow-up workflows, missed-call recovery, and CRM visibility."
+          description="A lead-response system for service businesses: $2,497 one-time standard implementation with documented handoff and training. Optional System Maintenance is $499/month."
         />
         <HeartbeatNavbar />
 
@@ -251,7 +248,7 @@ const AILeadResponseSystem = () => {
                 variants={fadeUp}
                 className="mt-6 text-lg text-navy-foreground/70 leading-relaxed max-w-3xl mx-auto"
               >
-                When inquiries come in, slow response, missed calls, inconsistent follow-up, and poor pipeline visibility can turn real opportunities into lost business. The AI Lead Conversion System gives service businesses a managed system for responding to new inquiries, recovering missed calls, following up consistently, tracking opportunities, and guiding prospects toward the appropriate next step.
+                When inquiries come in, slow response, missed calls, inconsistent follow-up, and poor pipeline visibility can turn real opportunities into lost business. The AI Lead Conversion System gives service businesses a structured system for responding to new inquiries, recovering missed calls, following up consistently, tracking opportunities, and guiding prospects toward the appropriate next step.
               </motion.p>
 
               <motion.p
@@ -360,21 +357,21 @@ const AILeadResponseSystem = () => {
               className="text-center"
             >
               <h2 className="section-title text-foreground">
-                This Is Not an Ad Campaign. It Is Managed Lead-Response Infrastructure.
+                This Is Not an Ad Campaign. It Is Lead-Response Infrastructure.
               </h2>
               <div className="mt-6 space-y-4 text-lg text-muted-foreground leading-relaxed">
                 <p>
                   The AI Lead Conversion System is designed for businesses that are already generating inquiries and need a more reliable way to respond to them, follow up with them, and keep track of them.
                 </p>
                 <p>
-                  HBOSB builds the initial system, then continues managing the approved workflows, integrations, and ongoing optimization.
+                  HBOSB implements the defined standard setup with documented handoff and training so your team can run it. System Maintenance is optional, not a required ongoing service.
                 </p>
               </div>
             </motion.div>
           </div>
         </section>
 
-        {/* Initial System Implementation + Ongoing System Management — navy */}
+        {/* Initial System Implementation + Optional System Maintenance — navy */}
         <section className="py-20 relative overflow-hidden bg-navy">
           <NavySectionBg />
           <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-5xl relative z-10">
@@ -394,7 +391,7 @@ const AILeadResponseSystem = () => {
                   Initial System Implementation
                 </h2>
                 <p className="mt-3 text-3xl sm:text-4xl font-extrabold text-primary">
-                  $997 <span className="text-base font-medium text-navy-foreground/60">one-time</span>
+                  $2,497 <span className="text-base font-medium text-navy-foreground/60">one-time</span>
                 </p>
                 <p className="mt-5 text-sm font-semibold uppercase tracking-wider text-navy-foreground/50">
                   Standard scope
@@ -408,7 +405,7 @@ const AILeadResponseSystem = () => {
                   ))}
                 </ul>
                 <p className="mt-6 text-sm text-navy-foreground/50 leading-relaxed">
-                  The exact implementation is confirmed before the build begins. Additional locations, new workflow families, substantial custom development, and additional integrations are scoped separately.
+                  The current standard setup covers one location. The exact implementation is confirmed before the build begins. Extra locations, migrations, complex or new integrations, material changes or new workflows, live AI voice, and ad management or media spend are quoted separately.
                 </p>
               </motion.div>
 
@@ -418,14 +415,14 @@ const AILeadResponseSystem = () => {
                 className="p-8 sm:p-10 rounded-2xl bg-navy-light/50 border border-navy-foreground/10 backdrop-blur-sm"
               >
                 <h2 className="text-2xl sm:text-3xl font-bold text-navy-foreground">
-                  Ongoing System Management
+                  Optional System Maintenance
                 </h2>
                 <p className="mt-3 text-3xl sm:text-4xl font-extrabold text-primary">
-                  $1,497
+                  $499
                   <span className="text-base font-medium text-navy-foreground/60">/month</span>
                 </p>
                 <p className="mt-5 text-sm font-semibold uppercase tracking-wider text-navy-foreground/50">
-                  Includes
+                  If elected, includes
                 </p>
                 <ul className="mt-4 space-y-2.5">
                   {managementScope.map((item) => (
@@ -437,10 +434,10 @@ const AILeadResponseSystem = () => {
                 </ul>
                 <div className="mt-6 space-y-3 text-sm text-navy-foreground/50 leading-relaxed">
                   <p>
-                    Minor modifications are refinements inside the existing system: message wording, timing, routing, fields, or small workflow adjustments. Unused modifications do not roll over.
+                    Maintenance starts at documented production go-live, or the agreed support start if added later. Your team remains responsible for customer conversations, bookings, and dispatch.
                   </p>
                   <p>
-                    A new workflow, new location, substantial redesign, new integration, new business process, or a materially expanded system is scoped separately.
+                    The written support allowance does not include daily customer handling, formal monthly strategy reviews, ongoing optimization, or two monthly modifications. Material changes and new workflows are quoted separately.
                   </p>
                 </div>
               </motion.div>
@@ -462,7 +459,7 @@ const AILeadResponseSystem = () => {
                 The System Supports Your Team. It Does Not Replace Your Team.
               </h2>
               <p className="section-subtitle mx-auto mt-4">
-                HBOSB manages the approved system configuration and workflows. The business remains responsible for the parts only the business can do.
+                HBOSB implements the agreed system with documented handoff and training. If elected, maintenance supports the installed workflows and supported integrations. Your team remains responsible for customer conversations, bookings, and dispatch.
               </p>
             </motion.div>
 
@@ -525,7 +522,7 @@ const AILeadResponseSystem = () => {
                 <p className="text-sm font-medium text-navy-foreground/50 uppercase tracking-wider mb-3">
                   Initial System Implementation
                 </p>
-                <p className="text-4xl font-extrabold text-navy-foreground">$997</p>
+                <p className="text-4xl font-extrabold text-navy-foreground">$2,497</p>
                 <p className="text-sm text-navy-foreground/50 mt-2">One-time</p>
               </motion.div>
               <motion.div
@@ -533,12 +530,12 @@ const AILeadResponseSystem = () => {
                 className="p-8 rounded-2xl bg-navy-light/50 border border-navy-foreground/10 text-center backdrop-blur-sm"
               >
                 <p className="text-sm font-medium text-navy-foreground/50 uppercase tracking-wider mb-3">
-                  Ongoing System Management
+                  Optional System Maintenance
                 </p>
                 <p className="text-4xl font-extrabold text-navy-foreground">
-                  $1,497<span className="text-lg font-normal text-navy-foreground/50">/mo</span>
+                  $499<span className="text-lg font-normal text-navy-foreground/50">/mo</span>
                 </p>
-                <p className="text-sm text-navy-foreground/50 mt-2">Monthly</p>
+                <p className="text-sm text-navy-foreground/50 mt-2">Monthly, only if elected</p>
               </motion.div>
             </motion.div>
 
@@ -549,7 +546,7 @@ const AILeadResponseSystem = () => {
               variants={fadeUp}
               className="mt-10 text-center text-sm text-navy-foreground/50 leading-relaxed max-w-2xl mx-auto"
             >
-              Management begins at documented production go-live. One initial paid monthly period is followed by month-to-month renewal.
+              Optional System Maintenance starts at documented production go-live, or the agreed support start if added later. Implementation includes documented handoff and training so your team can run the system without electing maintenance.
             </motion.p>
 
 
@@ -577,7 +574,7 @@ const AILeadResponseSystem = () => {
                   Third-party software and usage
                 </h3>
                 <p className="text-sm text-navy-foreground/60 mb-3">
-                  Separate unless a written proposal includes a stated allowance.
+                  Software subscriptions, approved integration tool charges, phone, messaging, and AI usage are separate and confirmed before launch.
                 </p>
                 <ul className="space-y-1.5">
                   {usageCosts.map((item) => (
@@ -691,7 +688,7 @@ const AILeadResponseSystem = () => {
                   In some cases, an engagement may begin as a controlled paid deployment. When that happens, we document the scope, the starting conditions, the responsibilities on each side, the success measures, and a review point.
                 </p>
                 <p>
-                  Standard public pricing applies unless HBOSB explicitly approves different terms in writing. A pilot is not an automatic discount, a revenue guarantee, or a performance promise.
+                  Standard pricing is $2,497 one-time for the defined one-location setup, with documented handoff and training. System Maintenance is optional at $499/month only if elected. Different terms require explicit written approval. A pilot is not an automatic discount, a revenue guarantee, or a performance promise.
                 </p>
               </div>
             </motion.div>

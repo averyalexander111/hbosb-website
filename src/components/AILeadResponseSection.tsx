@@ -21,7 +21,7 @@ const AILeadResponseSection = () => (
         </div>
         <div>
           <p className="text-base sm:text-lg leading-relaxed text-navy-foreground/75">
-            We build and manage the workflow from first inquiry through follow-up. Your team can see who needs a response, who owns it, and what to do next. Your people handle the calls and customer decisions.
+            We build the workflow from first inquiry through follow-up, with documented handoff and training so your team can run it. Your team can see who needs a response, who owns it, and what to do next. Your people handle customer conversations, bookings, and dispatch. System Maintenance is optional.
           </p>
           <Link
             to="/leads"

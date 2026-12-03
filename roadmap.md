@@ -1,5 +1,9 @@
 # Roadmap
 
+## Standard implementation and optional maintenance update (preview only)
+- [x] Reconcile active offer copy, structured data, and calculator costs without changing workflows or other offers
+- [x] Verify eight pricing/calculator rules, zero/optional-maintenance scenarios, rendered 390/1440 pages, unchanged formulas/links, and automatic production build; do not publish
+
 ## Homepage capability and example consolidation (preview only)
 - [x] Streamline homepage capabilities, product introduction, and getting started; retain protected content and other routes
 - [x] Verify rendered mobile/desktop order, links, motion, and overflow; confirm automatic build; do not publish

@@ -18,7 +18,7 @@ const steps = [
   {
     num: "03",
     title: "Agree the work before we build",
-    desc: "If there is a fit, we confirm scope, responsibilities, and supported tools before implementation. Management follows the agreed scope.",
+    desc: "If there is a fit, we confirm scope, responsibilities, and supported tools before implementation, with documented handoff and training. System Maintenance is optional.",
   },
 ];
 
