@@ -36,9 +36,9 @@ const Index = () => {
       <HeartbeatNavbar />
       <main>
         <HeartbeatHero />
-        <Suspense fallback={<Loader />}><AISystemsSection /></Suspense>
         <Suspense fallback={<Loader />}><AILeadResponseSection /></Suspense>
         <Suspense fallback={<Loader />}><SystemWalkthroughSection showAssessmentCTA={false} /></Suspense>
+        <Suspense fallback={<Loader />}><AISystemsSection /></Suspense>
         <Suspense fallback={<Loader />}><ImplementationSection /></Suspense>
         <Suspense fallback={<Loader />}><TechnologyCarousel /></Suspense>
         <Suspense fallback={<Loader />}><TestimonialsSection /></Suspense>
