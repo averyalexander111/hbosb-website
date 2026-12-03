@@ -31,7 +31,6 @@ export type Database = {
           title: string
           updated_at: string
         }
-        ComputedFields: never
         Insert: {
           author: string
           content: string
@@ -77,7 +76,6 @@ export type Database = {
           phone_number: string
           sms_consent: boolean
         }
-        ComputedFields: never
         Insert: {
           area_of_interest: string
           created_at?: string
@@ -105,7 +103,6 @@ export type Database = {
           id: number
           ts: string | null
         }
-        ComputedFields: never
         Insert: {
           id?: number
           ts?: string | null
@@ -123,7 +120,6 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
-        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: string
