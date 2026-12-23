@@ -27,7 +27,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 
-const IMPLEMENTATION_REVIEW_URL = "https://cal.com/hbosb/lead-system-install";
+const IMPLEMENTATION_REVIEW_URL = "https://cal.com/hbosb/lead-conversion-proposal-review";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 20 },
