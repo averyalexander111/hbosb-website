@@ -63,7 +63,7 @@ const AboutUs = () => {
                 <span className="whitespace-nowrap">Heartbeat of South&nbsp;Bay</span> helps service businesses improve inquiry response, follow-up, and customer communication through practical systems and ongoing management.
               </p>
               <p className="text-lg leading-relaxed text-muted-foreground">
-                We connect workflows, technology, and clear human responsibilities around the business need. Our primary offer, the AI Lead Conversion System, focuses on how incoming inquiries are handled and followed up, with documented handoff and training so your team can run it. System Maintenance is optional.
+                We connect workflows, technology, and clear human responsibilities around the business need. Our AI Lead Conversion System helps service businesses respond to inquiries, follow up consistently, and see what needs attention. We scope each implementation for the business and include documented handoff and training. Ongoing support is optional.
               </p>
             </motion.div>
           </div>

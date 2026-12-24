@@ -1,74 +1,15 @@
-import React, { useEffect } from "react";
+import React from "react";
+import { Link } from "react-router-dom";
 import HeartbeatNavbar from "@/components/HeartbeatNavbar";
 import HeartbeatFooter from "@/components/HeartbeatFooter";
 import SEOHead from "@/components/SEOHead";
-import { CheckCircle2 } from "lucide-react";
+import { ArrowRight, CheckCircle2 } from "lucide-react";
 import SubpageHero from "@/components/SubpageHero";
 import AnimatedSection from "@/components/AnimatedSection";
 import ContactForm from "@/components/ContactForm";
 import { Separator } from "@/components/ui/separator";
 
 const Contact = () => {
-  useEffect(() => {
-    const scriptId = "cal-embed-script";
-    if (document.getElementById(scriptId)) return;
-
-    const script = document.createElement("script");
-    script.id = scriptId;
-    script.type = "text/javascript";
-    script.innerHTML = `
-      (function (C, A, L) {
-        let p = function (a, ar) { a.q.push(ar); };
-        let d = C.document;
-        C.Cal = C.Cal || function () {
-          let cal = C.Cal;
-          let ar = arguments;
-          if (!cal.loaded) {
-            cal.ns = {};
-            cal.q = cal.q || [];
-            d.head.appendChild(d.createElement("script")).src = A;
-            cal.loaded = true;
-          }
-          if (ar[0] === L) {
-            const api = function () { p(api, arguments); };
-            const namespace = ar[1];
-            api.q = api.q || [];
-            if (typeof namespace === "string") {
-              cal.ns[namespace] = cal.ns[namespace] || api;
-              p(cal.ns[namespace], ar);
-              p(cal, ["initNamespace", namespace]);
-            } else p(cal, ar);
-            return;
-          }
-          p(cal, ar);
-        };
-      })(window, "https://app.cal.com/embed/embed.js", "init");
-
-      Cal("init", "ai-opportunity-assessment", { origin: "https://app.cal.com" });
-
-      Cal.ns["ai-opportunity-assessment"]("inline", {
-        elementOrSelector: "#my-cal-inline-ai-opportunity-assessment",
-        config: { "layout": "month_view", "useSlotsViewOnSmallScreen": "true" },
-        calLink: "hbosb/ai-opportunity-assessment",
-      });
-
-      Cal.ns["ai-opportunity-assessment"]("ui", {
-        "cssVarsPerTheme": {
-          "light": { "cal-brand": "#4a91c4" },
-          "dark": { "cal-brand": "#fafafa" }
-        },
-        "hideEventTypeDetails": false,
-        "layout": "month_view"
-      });
-    `;
-    document.head.appendChild(script);
-
-    return () => {
-      const el = document.getElementById(scriptId);
-      if (el) el.remove();
-    };
-  }, []);
-
   const trustPoints = [
     "AI automation solutions for small businesses",
     "CRM and workflow automation",
@@ -90,7 +31,7 @@ const Contact = () => {
       <main className="bg-background">
         <SubpageHero
           title="Get in Touch"
-          subtitle="Send us a message or schedule a call. We're here to help your business grow."
+          subtitle="Tell us what’s getting in the way of responding to inquiries, following up, or handing work off to the right person."
         />
 
         {/* PRIMARY: Contact Form + Trust */}
@@ -124,25 +65,23 @@ const Contact = () => {
           <Separator className="bg-border" />
         </div>
 
-        {/* SECONDARY: Cal.com Booking */}
+        {/* SECONDARY: Assessment */}
         <AnimatedSection>
           <section className="pb-16">
-            <div className="mx-auto max-w-[1100px] px-4">
-              <h2 className="text-2xl sm:text-3xl font-bold text-foreground text-center mb-3">
-                Prefer to Schedule a Call Instead?
+            <div className="mx-auto max-w-[1100px] px-4 text-center">
+              <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-3">
+                Find the Gaps in Your Lead-Handling Process
               </h2>
-              <p className="text-center text-muted-foreground mb-8 max-w-xl mx-auto">
-                Book a time that works best for you and we'll connect directly.
+              <p className="text-muted-foreground mb-8 max-w-xl mx-auto">
+                Get initial findings on lead response, follow-up, tracking, and handoff. The assessment is complimentary, and a review of your findings is optional.
               </p>
-              <div
-                className="w-full rounded-2xl bg-card shadow-lg overflow-hidden"
-                style={{ minHeight: 500 }}
+              <Link
+                to="/assessment"
+                className="group inline-flex items-center justify-center gap-2 text-center rounded-lg bg-primary px-8 py-4 text-sm sm:text-base font-semibold leading-snug text-primary-foreground border-glow-spin hover:shadow-[0_0_40px_hsl(var(--primary)/0.4)] hover:scale-[1.03] transition-[transform] duration-300"
               >
-                <div
-                  id="my-cal-inline-ai-opportunity-assessment"
-                  style={{ width: "100%", height: "100%", overflow: "scroll", minHeight: 500 }}
-                />
-              </div>
+                Start Your Free Assessment
+                <ArrowRight className="w-5 h-5 flex-shrink-0 transition-transform duration-300 group-hover:translate-x-1" />
+              </Link>
             </div>
           </section>
         </AnimatedSection>

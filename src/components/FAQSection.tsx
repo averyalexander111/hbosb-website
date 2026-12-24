@@ -6,11 +6,12 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { motion } from "framer-motion";
+import { Helmet } from "react-helmet-async";
 
 const FAQSection = React.memo(() => {
   const faqs = [
-    { question: "What is an AI Revenue System Assessment?", answer: "It’s a complimentary review of how your business receives, responds to, follows up with, and tracks inquiries. We identify likely gaps and recommend an appropriate next step. There is no purchase commitment." },
-    { question: "What is the AI Lead Conversion System?", answer: "The AI Lead Conversion System helps service businesses respond to inquiries, follow up consistently, recover missed opportunities, and keep leads visible. The defined one-location standard implementation is $2,497 one-time, with documented handoff and training so your team can run it. Optional System Maintenance is $499/month only if elected, starting at documented production go-live or the agreed support start if added later. It covers monitoring installed workflows and supported integrations, business-hours troubleshooting, and routine fixes within a written support allowance. Software subscriptions, approved integration tool charges, phone, messaging, and AI usage are separate and confirmed before launch. The exact configuration is confirmed during scope review." },
+    { question: "What is an AI Revenue System Assessment?", answer: "It’s a complimentary assessment of how your business receives, responds to, follows up with, and tracks inquiries. You’ll get initial findings on likely gaps and an appropriate next step. You can book an optional review to discuss your findings. No purchase is required." },
+    { question: "What is the AI Lead Conversion System?", answer: "It helps service businesses respond to new inquiries, follow up after missed calls where that workflow is in scope, and see which leads need attention. We confirm the scope, price, and required operating costs in a written proposal. Implementation includes documented handoff and training. System Maintenance is optional." },
     { question: "Does this replace my staff?", answer: "No. HBOSB uses automation and AI to support repeatable parts of the process, such as intake, follow-up, routing, notifications, and tracking. Your team remains responsible for conversations, sales decisions, customer service, fulfillment, and situations that require human judgment." },
     { question: "How long does implementation take?", answer: "Timing is confirmed after we review scope, required access, lead sources, integrations, and dependencies. We do not quote a fixed timeline before that review." },
     { question: "Do I need special software to use AI automation?", answer: "We can often work with tools your business already uses, including CRM, scheduling, and communication platforms. We confirm compatibility and identify any additional software, subscriptions, or usage costs during scope review." },
@@ -20,8 +21,24 @@ const FAQSection = React.memo(() => {
     { question: "What data security measures do you use?", answer: "HBOSB follows least-privilege principles for sensitive technical access and avoids placing passwords, API secrets, private keys, authentication tokens, or sensitive client credentials in ordinary documentation. Additional security or compliance requirements are reviewed for the specific implementation." },
   ];
 
+  // FAQ structured data is emitted only where these questions are visible,
+  // built from the same list so the markup always matches the page.
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://heartbeatofsouthbay.com/#faq",
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: { "@type": "Answer", text: faq.answer },
+    })),
+  };
+
   return (
     <section className="py-24 bg-navy">
+      <Helmet>
+        <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
+      </Helmet>
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

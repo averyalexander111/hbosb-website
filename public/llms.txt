@@ -2,17 +2,17 @@
 
 > AI Revenue Systems for service-based businesses: structured lead intake, approved follow-up workflows, missed-call recovery where scoped, and CRM visibility.
 
-Heartbeat of South Bay builds and manages AI systems — lead intake, approved follow-up workflows, CRM integration, and reporting — for local service businesses. Based in the South Bay (Los Angeles), serving the United States.
+Heartbeat of South Bay builds lead response, CRM, and workflow systems for service businesses. Implementation is scoped for each business and priced in a written proposal. Ongoing support is optional.
 
 ## Pages
 
 - [Home](/): Overview of AI Revenue Systems and how we help service businesses grow.
-- [Lead Conversion System](/leads): $2,497 one-time implementation for the current one-location defined standard setup, with documented handoff and training so the client can run it. Optional System Maintenance is $499/month only if elected, starting at documented production go-live or the agreed support start if added later. Maintenance covers monitoring installed workflows and supported integrations, business-hours troubleshooting, and routine fixes within a written support allowance. It does not include daily customer handling, formal monthly strategy reviews, ongoing optimization, or two monthly modifications. The client handles customer conversations, bookings, and dispatch. Software subscriptions, approved integration tool charges, phone, messaging, and AI usage are separate and confirmed before launch. Extra locations, migrations, complex or new integrations, material changes or new workflows, live AI voice, and ad management or media spend are quoted separately.
+- [Lead Conversion System](/leads): Lead response, follow-up, and CRM visibility scoped for each business. A written proposal sets implementation scope, price, and required operating costs. Implementation includes documented handoff and training. System Maintenance is optional. Managed services are scoped separately.
 - [ROI Calculator](/roi): Model a potential monthly scenario using your own assumptions. An estimation tool, not a forecast.
 - [About Us](/about): Founder story, philosophy, and credentials.
 - [Blog — The Pulse](/blog): Insights on AI Revenue Systems, lead conversion, and growth strategies.
 - [Contact](/contact): Get in touch by message, phone, or email.
-- [Assessment](/assessment): Request a complimentary AI Revenue System Assessment.
+- [Assessment](/assessment): Start a complimentary AI Revenue System Assessment for initial findings and an appropriate next step. An assessment review is optional.
 
 ## Optional
 

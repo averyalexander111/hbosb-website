@@ -1,8 +1,5 @@
 import React, { useState } from 'react';
 
-const DEFAULT_MONTHLY_MAINTENANCE = '0';
-const DEFAULT_ONE_TIME_IMPLEMENTATION = '2497';
-
 const DISCLAIMER =
   'This calculator is an estimation tool. Results are based entirely on the assumptions you enter and are not a forecast, guarantee, or promise of business performance.';
 
@@ -12,7 +9,9 @@ interface ScenarioResults {
   recoveredRevenue: number;
   savedHours: number;
   monthlyManagementCost: number;
+  monthlyManagementCostEntered: boolean;
   oneTimeImplementationCost: number;
+  oneTimeImplementationCostEntered: boolean;
   additionalAfterManagementFee: number;
   note: string;
 }
@@ -20,8 +19,8 @@ interface ScenarioResults {
 const ROICalculator = () => {
   const [results, setResults] = useState<ScenarioResults | null>(null);
   const [formData, setFormData] = useState({
-    monthlyManagementCost: DEFAULT_MONTHLY_MAINTENANCE,
-    oneTimeImplementationCost: DEFAULT_ONE_TIME_IMPLEMENTATION,
+    monthlyManagementCost: '',
+    oneTimeImplementationCost: '',
     currentRevenue: '',
     monthlyCustomers: '',
     averageSpend: '',
@@ -37,6 +36,10 @@ const ROICalculator = () => {
     const n = parseFloat((value || '').replace(/,/g, ''));
     return isNaN(n) ? 0 : n;
   };
+
+  // A cost counts as entered only when the field holds a number, so a blank
+  // field is never treated as a $0 quote while an explicit 0 still is.
+  const entered = (value: string) => (value || '').trim() !== '' && !isNaN(parseFloat(value.replace(/,/g, '')));
 
   const money = (n: number) => n.toLocaleString(undefined, { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
 
@@ -76,7 +79,9 @@ const ROICalculator = () => {
       recoveredRevenue,
       savedHours,
       monthlyManagementCost,
+      monthlyManagementCostEntered: entered(formData.monthlyManagementCost),
       oneTimeImplementationCost,
+      oneTimeImplementationCostEntered: entered(formData.oneTimeImplementationCost),
       additionalAfterManagementFee,
       note
     });
@@ -92,7 +97,7 @@ const ROICalculator = () => {
           Model a Potential Monthly Scenario Using Your Own Assumptions
         </h2>
         <p className="mb-4 text-sm sm:text-base text-navy-foreground/50">
-          Enter your own numbers to model a monthly scenario. Business assumptions are blank. Implementation defaults to $2,497; optional maintenance defaults to $0.
+          Enter your own assumptions to model a monthly scenario. Add your implementation and ongoing service costs if you have them.
         </p>
 
         <div className="mb-6 rounded-lg border border-primary/25 bg-primary/[0.06] p-4">
@@ -105,30 +110,28 @@ const ROICalculator = () => {
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-x-3">
             <div>
-              <label className={labelClasses} htmlFor="roi-monthly-cost">Optional System Maintenance ($ / month)</label>
+              <label className={labelClasses} htmlFor="roi-monthly-cost">Optional ongoing service cost ($ / month)</label>
               <input
                 id="roi-monthly-cost"
                 type="number"
                 value={formData.monthlyManagementCost}
                 onChange={(e) => setFormData({ ...formData, monthlyManagementCost: e.target.value })}
-                placeholder="0"
                 className={inputClasses}
               />
             </div>
             <div>
-              <label className={labelClasses} htmlFor="roi-onetime-cost">One-Time Implementation ($, separate)</label>
+              <label className={labelClasses} htmlFor="roi-onetime-cost">One-time implementation cost ($)</label>
               <input
                 id="roi-onetime-cost"
                 type="number"
                 value={formData.oneTimeImplementationCost}
                 onChange={(e) => setFormData({ ...formData, oneTimeImplementationCost: e.target.value })}
-                placeholder="2497"
                 className={inputClasses}
               />
             </div>
           </div>
           <p id="roi-cost-note" className="mb-5 text-xs text-navy-foreground/40">
-            Leave maintenance at $0 if not elected. Enter $499 to model optional monthly System Maintenance. Software subscriptions, approved integration tool charges, phone, messaging, and AI usage are excluded and confirmed before launch. The one-time implementation cost is shown separately and is not included in the monthly figures below.
+            Use your own cost estimates or amounts from a written proposal. Enter 0 for ongoing services if you want to model a scenario without them. Software, hosting, subscriptions, and usage charges are outside this calculation. One-time implementation is shown separately from monthly figures.
           </p>
 
           <p className="mb-2 text-sm font-semibold uppercase tracking-wider text-navy-foreground/45">
@@ -270,16 +273,18 @@ const ROICalculator = () => {
               <p><strong>Modeled additional monthly revenue:</strong> {isFinite(results.additionalRevenue) ? money(results.additionalRevenue) : '—'}</p>
               <p><strong>Modeled recovered revenue from missed calls:</strong> {isFinite(results.recoveredRevenue) ? money(results.recoveredRevenue) : '—'}</p>
               <p><strong>Modeled weekly admin hours potentially saved:</strong> {isFinite(results.savedHours) ? results.savedHours.toFixed(1) + ' hrs' : '—'}</p>
-              <p><strong>Optional monthly maintenance cost modeled:</strong> {isFinite(results.monthlyManagementCost) ? money(results.monthlyManagementCost) : '—'}</p>
-              <p><strong>One-time implementation cost (separate):</strong> {isFinite(results.oneTimeImplementationCost) ? money(results.oneTimeImplementationCost) : '—'}</p>
-              <p>
-                <strong>Modeled additional monthly revenue less optional maintenance (not profit):</strong>{' '}
-                {isFinite(results.additionalAfterManagementFee) ? money(results.additionalAfterManagementFee) : '—'}
-              </p>
+              <p><strong>Modeled optional ongoing service cost:</strong> {results.monthlyManagementCostEntered && isFinite(results.monthlyManagementCost) ? money(results.monthlyManagementCost) : 'Not entered'}</p>
+              <p><strong>One-time implementation cost:</strong> {results.oneTimeImplementationCostEntered && isFinite(results.oneTimeImplementationCost) ? money(results.oneTimeImplementationCost) : 'Not entered'}</p>
+              {results.monthlyManagementCostEntered && (
+                <p>
+                  <strong>Modeled additional monthly revenue less entered ongoing service cost:</strong>{' '}
+                  {isFinite(results.additionalAfterManagementFee) ? money(results.additionalAfterManagementFee) : '—'}
+                </p>
+              )}
             </div>
             <p className="text-xs text-navy-foreground/50 mt-3">{results.note}</p>
             <p className="text-xs text-navy-foreground/50 mt-2">
-              These figures are revenue estimates, not profit. They exclude your cost of delivering the work, third-party software and usage charges, taxes, and any other business expense. {DISCLAIMER}
+              These figures are revenue estimates and do not measure profit. They exclude your cost of delivering the work, software, hosting, subscriptions, and usage charges, taxes, and any other business expense. {DISCLAIMER}
             </p>
           </div>
         )}

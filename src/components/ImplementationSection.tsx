@@ -8,17 +8,17 @@ const steps = [
   {
     num: "01",
     title: "Start with the free assessment",
-    desc: "Share how you handle inquiries. Get initial findings on response, follow-up, tracking, and handoff.",
+    desc: "Share how you handle inquiries and get initial findings on response, follow-up, tracking, and handoff.",
   },
   {
     num: "02",
-    title: "Review if useful",
-    desc: "An optional assessment review can clarify your needs and an appropriate next step. No purchase is required.",
+    title: "Choose the next step",
+    desc: "An optional assessment review can clarify what needs attention. A well-defined problem can move to implementation scoping. When deeper discovery is needed, we may recommend the paid Business Systems Audit & AI Blueprint.",
   },
   {
     num: "03",
-    title: "Agree the work before we build",
-    desc: "If there is a fit, we confirm scope, responsibilities, and supported tools before implementation, with documented handoff and training. System Maintenance is optional.",
+    title: "Review your proposal",
+    desc: "If implementation is a fit, we put the scope, price, responsibilities, and required operating costs in writing before you decide. Implementation includes documented handoff and training. Ongoing support is optional.",
   },
 ];
 

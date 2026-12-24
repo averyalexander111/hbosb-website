@@ -5,8 +5,8 @@ import { Globe, MessageSquare, Workflow } from "lucide-react";
 const services = [
   {
     icon: Globe,
-    title: "Websites & Inquiry Forms",
-    desc: "We build websites and inquiry forms that help customers understand your services and get in touch.",
+    title: "Website Intake & Inquiry Forms",
+    desc: "We can connect website forms and other approved inquiry sources to your lead-handling workflow so requests reach the right people.",
     accent: "bg-primary text-primary-foreground",
   },
   {
@@ -39,7 +39,7 @@ const AISystemsSection = () => (
           id="capabilities-heading"
           className="section-title text-foreground mb-8 sm:mb-10"
         >
-          What We Build and Manage
+          What We Can Build Around Your Workflow
         </motion.h2>
         <div className="border-t border-foreground/15">
           {services.map((service, index) => (
@@ -68,7 +68,7 @@ const AISystemsSection = () => (
           ))}
         </div>
         <p className="mt-6 text-base text-muted-foreground leading-relaxed">
-          Need a website or help connecting the tools you already use?{" "}
+          Already know where inquiries or handoffs are getting stuck?{" "}
           <a
             href="#consultation"
             className="font-medium text-primary underline underline-offset-4 hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background rounded-sm"

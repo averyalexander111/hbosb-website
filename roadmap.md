@@ -65,3 +65,13 @@
 - [x] Add one secondary external text anchor to the capability statement
 - [x] Replace the four mixed expertise cards with the three confirmed credentials and rebalance the grid
 - [x] Verify 1440/390 rendering, link target/security/focus, and production build; do not publish
+
+## Commercial alignment v0.2 working copy (preview only, not published)
+- [x] H1 homepage: lead system teaser, capabilities title/row/contact prompt, three getting-started cards, two FAQ answers
+- [x] L1 /leads: review CTA label, hero support line, scope paragraph, proposal and optional-support panels without prices, Investment and paid-pilot sections removed, closing pathway with Blueprint link, FAQ edits
+- [x] H2 About paragraph; C1 Contact subtitle and assessment block replacing the calendar embed
+- [x] R1 calculator: blank cost fields, "Not entered", net line only when an ongoing cost is supplied
+- [x] M1 metadata: /leads description, ProfessionalService description, homepage-only FAQ markup, llms.txt
+- [x] Checked in Chromium at 1280 and 390 with outside requests blocked; production build passed
+- [ ] Founder review of the working copy before release
+- [ ] Provider-side Cal.com event copy and duration (including legacy lead-system-install) not reviewed from the site
