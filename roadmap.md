@@ -75,3 +75,8 @@
 - [x] Checked in Chromium at 1280 and 390 with outside requests blocked; production build passed
 - [ ] Founder review of the working copy before release
 - [ ] Provider-side Cal.com event copy and duration (including legacy lead-system-install) not reviewed from the site
+
+## Founder-approved Dec 24 commercial refinements (preview only)
+- [x] Cohesive light homepage teaser, shorter assessment button labels, centered process CTA, contact-led alternative to public implementation booking
+- [x] Verify rendered mobile/desktop visuals, CTA inventory, protected motion, mocked assessment/contact flows, build/type and isolated diff
+- [ ] Founder review before operator release; no agent publication or provider changes

@@ -10,7 +10,6 @@ import {
   Inbox,
   CheckCircle2,
   ArrowRight,
-  Compass,
   ClipboardList,
 } from "lucide-react";
 import HeartbeatNavbar from "@/components/HeartbeatNavbar";
@@ -25,8 +24,6 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-
-const IMPLEMENTATION_REVIEW_URL = "https://cal.com/hbosb/lead-conversion-proposal-review";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 20 },
@@ -197,27 +194,23 @@ const AILeadResponseSystem = () => {
 
               <motion.div
                 variants={fadeUp}
-                className="mt-10 flex flex-col sm:flex-row gap-4 justify-center"
+                className="mt-10 flex flex-col items-center gap-5"
               >
                 <Link
                   to="/assessment"
                   className="group inline-flex items-center justify-center gap-2 text-center rounded-lg bg-primary px-8 py-4 text-sm sm:text-base font-semibold leading-snug text-primary-foreground border-glow-spin hover:shadow-[0_0_40px_hsl(var(--primary)/0.4)] hover:scale-[1.03] transition-[transform] duration-300"
                 >
-                  Start Your Free Assessment
+                  Start Your Assessment
                   <ArrowRight className="w-5 h-5 flex-shrink-0 transition-transform duration-300 group-hover:translate-x-1" />
                 </Link>
-                <a
-                  href={IMPLEMENTATION_REVIEW_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center text-center rounded-lg border border-navy-foreground/20 px-8 py-4 text-sm sm:text-base font-semibold leading-snug text-navy-foreground hover:bg-navy-foreground/5 transition-colors duration-200"
-                >
-                  Book a Complimentary Implementation Review
-                </a>
               </motion.div>
 
-              <motion.p variants={fadeUp} className="mt-6 text-sm text-navy-foreground/40">
-                Already know what needs to change? We can review your lead flow, confirm what’s feasible, and discuss the next step.
+              <motion.p variants={fadeUp} className="mt-6 text-sm text-navy-foreground/70">
+                Already know what needs to change?{" "}
+                <Link to="/contact" className="text-navy-foreground/80 underline underline-offset-4 hover:text-navy-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+                  Contact us
+                </Link>{" "}
+                to discuss your lead flow, what’s feasible, and the next step.
               </motion.p>
             </motion.div>
           </div>
@@ -476,7 +469,7 @@ const AILeadResponseSystem = () => {
               </h2>
               <div className="mt-6 space-y-4 text-lg text-muted-foreground leading-relaxed">
                 <p>
-                  Start with the complimentary AI Revenue System Assessment if you want initial findings. If you already know where leads are getting stuck, book a complimentary implementation review to discuss the problem, feasibility, and what a proposal would cover.
+                  Start with the complimentary AI Revenue System Assessment if you want initial findings. If you already know where leads are getting stuck, contact us to discuss the problem, feasibility, and what a proposal would cover.
                 </p>
                 <p>
                   If the issues span several workflows or you need a roadmap before deciding what to build, we may recommend the paid{" "}
@@ -492,27 +485,24 @@ const AILeadResponseSystem = () => {
                 </p>
               </div>
 
-              <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+              <div className="mt-10 flex flex-col items-center gap-5">
                 <Link
                   to="/assessment"
                   className="group inline-flex items-center justify-center gap-2 text-center rounded-lg bg-primary px-8 py-4 text-sm sm:text-base font-semibold leading-snug text-primary-foreground border-glow-spin hover:shadow-[0_0_40px_hsl(var(--primary)/0.4)] hover:scale-[1.03] transition-[transform] duration-300"
                 >
-                  Start Your Free Assessment
+                  Start Your Assessment
                   <ArrowRight className="w-5 h-5 flex-shrink-0 transition-transform duration-300 group-hover:translate-x-1" />
                 </Link>
-                <a
-                  href={IMPLEMENTATION_REVIEW_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 text-center rounded-lg border border-border px-8 py-4 text-sm sm:text-base font-semibold leading-snug text-foreground hover:bg-card transition-colors duration-200"
+                <Link
+                  to="/contact"
+                  className="font-semibold text-primary underline underline-offset-4 hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-4 rounded-sm"
                 >
-                  <Compass className="w-5 h-5 flex-shrink-0 text-primary" />
-                  Book a Complimentary Implementation Review
-                </a>
+                  Contact us about your lead flow
+                </Link>
               </div>
 
               <p className="mt-6 text-sm text-muted-foreground/70">
-                Implementation onboarding is scheduled after you approve the scope and sign the agreement.
+                Implementation and proposal reviews are shared privately with qualified prospects. Implementation onboarding is scheduled privately after you approve the scope, sign the agreement, and make the required payment.
               </p>
             </motion.div>
           </div>

@@ -30,12 +30,6 @@ const ImplementationSection = () => (
           <h2 id="getting-started-heading" className="section-title text-foreground max-w-3xl">
             How We Put Your System in Place
           </h2>
-          <Button asChild className="self-start shrink-0 h-auto px-6 py-3 border-glow-spin rounded-lg">
-            <Link to="/assessment">
-              Start Your Free Assessment
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
-          </Button>
         </div>
         <ol className="grid md:grid-cols-3 gap-8 lg:gap-12">
           {steps.map((step, index) => (
@@ -53,6 +47,14 @@ const ImplementationSection = () => (
             </motion.li>
           ))}
         </ol>
+        <div className="mt-10 sm:mt-12 flex justify-center">
+          <Button asChild className="max-w-full justify-center h-auto px-6 py-3 border-glow-spin rounded-lg">
+            <Link to="/assessment">
+              Start Your Assessment
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
+          </Button>
+        </div>
       </div>
     </div>
   </section>
