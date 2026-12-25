@@ -52,7 +52,7 @@ const HeartbeatHero = () => {
             {...enter(0)}
             className="order-1 text-5xl sm:text-6xl md:text-7xl font-extrabold tracking-tight leading-[1.1] text-navy-foreground"
           >
-            Respond faster, follow up consistently, and turn more leads into customers.
+            Turn more of your leads into customers.
           </motion.h1>
 
           <motion.p
