@@ -34,7 +34,7 @@ const Index = () => {
         canonicalUrl="https://heartbeatofsouthbay.com/"
       />
       <HeartbeatNavbar />
-      <main>
+      <main className="balanced-copy">
         <HeartbeatHero />
         <Suspense fallback={<Loader />}><AILeadResponseSection /></Suspense>
         <Suspense fallback={<Loader />}><SystemWalkthroughSection showAssessmentCTA={false} /></Suspense>

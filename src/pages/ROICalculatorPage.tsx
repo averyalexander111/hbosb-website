@@ -15,7 +15,7 @@ const ROICalculatorPage = () => {
         description="Model a potential monthly scenario for an AI Lead Conversion System using your own assumptions. An estimation tool, not a forecast or guarantee."
       />
       <HeartbeatNavbar />
-      <main>
+      <main className="balanced-copy">
         <SubpageHero
           title="Scenario Model"
           subtitle="Model a potential monthly scenario using your own assumptions. This is an estimation tool, not a forecast or guarantee."

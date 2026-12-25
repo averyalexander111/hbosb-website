@@ -1,5 +1,9 @@
 # Roadmap
 
+## Main-page typography cleanup (preview only)
+- [x] Balance headings and improve paragraph endings on Home, Leads, About, Contact, ROI, and Assessment only; preserve copy, layouts, and behavior
+- [x] Verified six pages at 390/430/768/1024/1280/1440, reviewed screenshots, checked no overflow and Blog/legal exclusion; build OK, protected source unchanged, hero controls/walkthrough/empty contact validation passed with external calls blocked; not published
+
 ## Standard implementation and optional maintenance update (preview only)
 - [x] Reconcile active offer copy, structured data, and calculator costs without changing workflows or other offers
 - [x] Verify eight pricing/calculator rules, zero/optional-maintenance scenarios, rendered 390/1440 pages, unchanged formulas/links, and automatic production build; do not publish

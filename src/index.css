@@ -101,6 +101,15 @@
 }
 
 @layer components {
+  /* Opt-in typography keeps Blog, legal pages, and shared navigation unchanged. */
+  .balanced-copy :where(h1, h2, h3, h4) {
+    text-wrap: balance;
+  }
+
+  .balanced-copy p {
+    text-wrap: pretty;
+  }
+
   .section-container {
     @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12;
   }

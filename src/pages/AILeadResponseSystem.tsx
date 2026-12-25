@@ -139,7 +139,7 @@ const NavySectionBg = () => (
 const AILeadResponseSystem = () => {
   return (
     <div className="min-h-screen">
-      <main className="bg-background">
+      <main className="bg-background balanced-copy">
         <SEOHead
           title="AI Lead Conversion System | Heartbeat of South Bay"
           description="A lead-response system scoped for your business, with a written implementation proposal, documented handoff and training, and optional ongoing support."
@@ -175,7 +175,7 @@ const AILeadResponseSystem = () => {
                 variants={fadeUp}
                 className="mt-6 text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-[1.1] text-navy-foreground"
               >
-                Your Leads Shouldn't Depend on Someone Remembering to Follow Up
+                Your Leads Shouldn't Depend on Someone Remembering to <span className="whitespace-nowrap">Follow Up</span>
               </motion.h1>
 
               <motion.p
@@ -318,7 +318,7 @@ const AILeadResponseSystem = () => {
                 variants={scaleIn}
                 className="p-8 sm:p-10 rounded-2xl bg-navy-light/50 border border-navy-foreground/10 backdrop-blur-sm"
               >
-                <h2 className="text-2xl sm:text-3xl font-bold text-navy-foreground">
+                <h2 className="text-xl sm:text-2xl font-bold text-navy-foreground">
                   Your Implementation Proposal
                 </h2>
                 <div className="mt-5 space-y-4 text-base text-navy-foreground/70 leading-relaxed">
@@ -335,7 +335,7 @@ const AILeadResponseSystem = () => {
                 variants={scaleIn}
                 className="p-8 sm:p-10 rounded-2xl bg-navy-light/50 border border-navy-foreground/10 backdrop-blur-sm"
               >
-                <h2 className="text-2xl sm:text-3xl font-bold text-navy-foreground">
+                <h2 className="text-xl sm:text-2xl font-bold text-navy-foreground">
                   Optional Support After Launch
                 </h2>
                 <div className="mt-5 space-y-4 text-base text-navy-foreground/70 leading-relaxed">

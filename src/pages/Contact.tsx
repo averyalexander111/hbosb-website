@@ -28,7 +28,7 @@ const Contact = () => {
       />
       <HeartbeatNavbar />
 
-      <main className="bg-background">
+      <main className="bg-background balanced-copy">
         <SubpageHero
           title="Get in Touch"
           subtitle="Tell us what’s getting in the way of responding to inquiries, following up, or handing work off to the right person."

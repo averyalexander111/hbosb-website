@@ -399,7 +399,7 @@ const Audit = () => {
       />
       <HeartbeatNavbar forceSolid={view !== "intro"} />
 
-      <main className="bg-background min-h-screen">
+      <main className="bg-background min-h-screen balanced-copy">
         {view === "intro" && (
           <>
             <section className="relative overflow-hidden bg-navy pt-32 pb-20">

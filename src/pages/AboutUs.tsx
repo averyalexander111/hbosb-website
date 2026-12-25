@@ -48,7 +48,7 @@ const AboutUs = () => {
         canonicalUrl={`${window.location.origin}/about`}
       />
       <HeartbeatNavbar />
-      <main>
+      <main className="balanced-copy">
         {/* 1. Hero */}
         <SubpageHero
           title="About Heartbeat of South&nbsp;Bay"
