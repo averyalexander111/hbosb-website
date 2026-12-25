@@ -111,7 +111,7 @@ const HeartbeatHero = () => {
 
           <motion.div
             {...enter(0.6, 0)}
-            className="order-4 sm:order-6 mt-4 sm:mt-6 flex w-fit sm:w-full max-w-full items-center gap-4 sm:justify-between"
+            className="order-4 sm:order-6 mt-4 sm:mt-6 flex w-full max-w-full items-center justify-between gap-6 sm:gap-4"
           >
             <p className="min-w-0 text-sm text-navy-foreground/60">
               Complimentary assessment · No commitment required

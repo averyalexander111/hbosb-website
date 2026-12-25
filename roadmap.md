@@ -1,5 +1,9 @@
 # Roadmap
 
+## Final icon and spacing tweaks (preview only)
+- [x] Add matching blue Clock icon to Hours and increase phone reassurance/control separation; preserve text, links, and animation behavior
+- [x] Verified 390/430/768/1280 spacing, matching icon, pause/play, reduced motion, screenshots, no overflow/runtime errors, and build OK; no live submissions or publication. Actual Safari/devices not tested.
+
 ## Final visual refinement (preview only)
 - [x] Keep homepage social links in the footer only; preserve shared Contact section defaults on other pages
 - [x] Place homepage reassurance directly below phone actions; preserve wording, benefit pills, and animation controls

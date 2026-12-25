@@ -1,5 +1,5 @@
 import React from "react";
-import { Facebook, Instagram, Mail, Phone } from "lucide-react";
+import { Clock, Facebook, Instagram, Mail, Phone } from "lucide-react";
 import ContactForm from "@/components/ContactForm";
 
 const ConnectSection = React.memo(({ showSocial = true }: { showSocial?: boolean }) => {
@@ -58,7 +58,10 @@ const ConnectSection = React.memo(({ showSocial = true }: { showSocial?: boolean
 
               {/* Hours */}
               <div className="flex flex-col items-center text-center">
-                <h4 className="font-semibold mb-2 text-foreground">Hours</h4>
+                <div className="flex items-center space-x-2 mb-2">
+                  <Clock className="w-5 h-5 text-primary" aria-hidden="true" />
+                  <h4 className="font-semibold text-foreground">Hours</h4>
+                </div>
                 <div className="text-muted-foreground text-sm space-y-1">
                   <p>Mon-Fri: 8:30am-7pm</p>
                   <p>Sat: 9:30am-3:30pm</p>
