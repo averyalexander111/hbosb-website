@@ -194,7 +194,7 @@ const AILeadResponseSystem = () => {
 
               <motion.div
                 variants={fadeUp}
-                className="mt-10 flex flex-col items-center gap-5"
+                className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4"
               >
                 <Link
                   to="/assessment"
@@ -203,14 +203,16 @@ const AILeadResponseSystem = () => {
                   Start Your Assessment
                   <ArrowRight className="w-5 h-5 flex-shrink-0 transition-transform duration-300 group-hover:translate-x-1" />
                 </Link>
+                <Link
+                  to="/contact"
+                  className="inline-flex items-center justify-center text-center rounded-lg border border-navy-foreground/30 px-8 py-4 text-sm sm:text-base font-semibold leading-snug text-navy-foreground hover:bg-navy-foreground/10 hover:border-navy-foreground/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-300"
+                >
+                  Contact Us
+                </Link>
               </motion.div>
 
-              <motion.p variants={fadeUp} className="mt-6 text-sm text-navy-foreground/70">
-                Already know what needs to change?{" "}
-                <Link to="/contact" className="text-navy-foreground/80 underline underline-offset-4 hover:text-navy-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
-                  Contact us
-                </Link>{" "}
-                to discuss your lead flow, what’s feasible, and the next step.
+              <motion.p variants={fadeUp} className="mt-6 text-sm text-navy-foreground/70 max-w-2xl mx-auto">
+                Already know what needs to change? Contact us to discuss where leads are getting stuck and what an implementation might involve.
               </motion.p>
             </motion.div>
           </div>
@@ -469,7 +471,7 @@ const AILeadResponseSystem = () => {
               </h2>
               <div className="mt-6 space-y-4 text-lg text-muted-foreground leading-relaxed">
                 <p>
-                  Start with the complimentary AI Revenue System Assessment if you want initial findings. If you already know where leads are getting stuck, contact us to discuss the problem, feasibility, and what a proposal would cover.
+                  Start with the complimentary AI Revenue System Assessment if you want initial findings. If you already know where leads are getting stuck, contact us to discuss your needs. If implementation is a fit, we’ll scope the work and send a written proposal.
                 </p>
                 <p>
                   If the issues span several workflows or you need a roadmap before deciding what to build, we may recommend the paid{" "}
@@ -485,7 +487,7 @@ const AILeadResponseSystem = () => {
                 </p>
               </div>
 
-              <div className="mt-10 flex flex-col items-center gap-5">
+              <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
                 <Link
                   to="/assessment"
                   className="group inline-flex items-center justify-center gap-2 text-center rounded-lg bg-primary px-8 py-4 text-sm sm:text-base font-semibold leading-snug text-primary-foreground border-glow-spin hover:shadow-[0_0_40px_hsl(var(--primary)/0.4)] hover:scale-[1.03] transition-[transform] duration-300"
@@ -495,15 +497,11 @@ const AILeadResponseSystem = () => {
                 </Link>
                 <Link
                   to="/contact"
-                  className="font-semibold text-primary underline underline-offset-4 hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-4 rounded-sm"
+                  className="inline-flex items-center justify-center text-center rounded-lg border border-foreground/30 px-8 py-4 text-sm sm:text-base font-semibold leading-snug text-foreground hover:bg-foreground/5 hover:border-foreground/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background transition-colors duration-300"
                 >
-                  Contact us about your lead flow
+                  Contact Us
                 </Link>
               </div>
-
-              <p className="mt-6 text-sm text-muted-foreground/70">
-                Implementation and proposal reviews are shared privately with qualified prospects. Implementation onboarding is scheduled privately after you approve the scope, sign the agreement, and make the required payment.
-              </p>
             </motion.div>
           </div>
         </section>

@@ -13,7 +13,7 @@ const steps = [
   {
     num: "02",
     title: "Choose the next step",
-    desc: "An optional assessment review can clarify what needs attention. A well-defined problem can move to implementation scoping. When deeper discovery is needed, we may recommend the paid Business Systems Audit & AI Blueprint.",
+    desc: "An optional assessment review can clarify what needs attention. Already know what needs to change? Contact us to discuss implementation scoping. When deeper discovery is needed, we may recommend the paid Business Systems Audit & AI Blueprint.",
   },
   {
     num: "03",
