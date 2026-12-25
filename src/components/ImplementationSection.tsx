@@ -7,13 +7,13 @@ import { Button } from "@/components/ui/button";
 const steps = [
   {
     num: "01",
-    title: "Start with the free assessment",
+    title: "Start with the complimentary assessment",
     desc: "Share how you handle inquiries and get initial findings on response, follow-up, tracking, and handoff.",
   },
   {
     num: "02",
-    title: "Choose the next step",
-    desc: "An optional assessment review can clarify what needs attention. Already know what needs to change? Contact us to discuss implementation scoping. When deeper discovery is needed, we may recommend the paid Business Systems Audit & AI Blueprint.",
+    title: "Choose your next step",
+    desc: "Want help interpreting your findings? Book an assessment review. Already know what needs to change? Contact us to discuss the work. If we need to look deeper, we may recommend a paid audit that gives you a plan for what to fix first.",
   },
   {
     num: "03",
@@ -28,7 +28,7 @@ const ImplementationSection = () => (
       <div className="max-w-6xl mx-auto border-t border-foreground/15 pt-12">
         <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6 mb-10">
           <h2 id="getting-started-heading" className="section-title text-foreground max-w-3xl">
-            How We Put Your System in Place
+            How to Get Started
           </h2>
         </div>
         <ol className="grid md:grid-cols-3 gap-8 lg:gap-12">
