@@ -442,6 +442,15 @@ const Audit = () => {
                         </div>
                       ))}
                     </div>
+                    <aside aria-labelledby="assessment-example-heading" className="mt-6 rounded-2xl border border-primary/25 bg-navy-light p-5 sm:p-6">
+                      <h2 id="assessment-example-heading" className="text-lg font-semibold text-navy-foreground">Example finding</h2>
+                      <p className="mt-3 text-base leading-relaxed text-navy-foreground/85">
+                        Your team receives new inquiries, but nobody is consistently assigned to follow up.
+                      </p>
+                      <p className="mt-3 text-sm leading-relaxed text-navy-foreground/80">
+                        Suggested next step: Assign one person to own the first response and track which inquiries are still waiting.
+                      </p>
+                    </aside>
                   </div>
 
                   <motion.div

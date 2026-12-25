@@ -9,7 +9,7 @@ import { lazyWithReload } from "@/lib/lazyWithReload";
 const AISystemsSection = lazyWithReload(() => import("@/components/AISystemsSection"));
 
 const ImplementationSection = lazyWithReload(() => import("@/components/ImplementationSection"));
-const TechnologyCarousel = lazyWithReload(() => import("@/components/TechnologyCarousel"));
+const ClientImplementationSection = lazyWithReload(() => import("@/components/ClientImplementationSection"));
 const TestimonialsSection = lazyWithReload(() => import("@/components/TestimonialsSection"));
 const FAQSection = lazyWithReload(() => import("@/components/FAQSection"));
 const AILeadResponseSection = lazyWithReload(() => import("@/components/AILeadResponseSection"));
@@ -38,9 +38,9 @@ const Index = () => {
         <HeartbeatHero />
         <Suspense fallback={<Loader />}><AILeadResponseSection /></Suspense>
         <Suspense fallback={<Loader />}><SystemWalkthroughSection showAssessmentCTA={false} /></Suspense>
+        <Suspense fallback={<Loader />}><ClientImplementationSection /></Suspense>
         <Suspense fallback={<Loader />}><AISystemsSection /></Suspense>
         <Suspense fallback={<Loader />}><ImplementationSection /></Suspense>
-        <Suspense fallback={<Loader />}><TechnologyCarousel /></Suspense>
         <Suspense fallback={<Loader />}><TestimonialsSection /></Suspense>
         <Suspense fallback={<Loader />}><FAQSection /></Suspense>
         <Suspense fallback={<Loader />}><FinalCTASection /></Suspense>

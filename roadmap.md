@@ -1,5 +1,11 @@
 # Roadmap
 
+## Founder-approved client example and assessment UX (draft only)
+- [x] Add anonymous client implementation after illustrative walkthrough; remove homepage-only technology carousel
+- [x] Reorder mobile hero actions, replace duplicate/ROI hero actions with walkthrough secondary link, retain navigation
+- [x] Add static example before assessment contact fields in reading order and beside form on desktop
+- [x] Verified 390/1440 screenshots and reading/visual order, assessment/anchor links, ROI navigation, no duplicate hero action/carousel/overflow, pause/play and reduced-motion controls; build OK and protected source unchanged. No live submissions or publication; hosted preview and live delivery not tested.
+
 ## Main-page typography cleanup (preview only)
 - [x] Balance headings and improve paragraph endings on Home, Leads, About, Contact, ROI, and Assessment only; preserve copy, layouts, and behavior
 - [x] Verified six pages at 390/430/768/1024/1280/1440, reviewed screenshots, checked no overflow and Blog/legal exclusion; build OK, protected source unchanged, hero controls/walkthrough/empty contact validation passed with external calls blocked; not published
