@@ -17,7 +17,7 @@ const AILeadResponseSection = () => (
           <div>
             <p className="text-sm font-semibold text-[hsl(var(--signal))] mb-3">Lead response and follow-up</p>
             <h2 id="lead-system-heading" className="text-3xl lg:text-4xl font-bold text-navy-foreground leading-tight">
-              AI Lead Conversion System
+              Lead Conversion System
             </h2>
           </div>
           <div>

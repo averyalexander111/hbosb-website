@@ -357,7 +357,7 @@ export const AUDIT_RECOMMENDATION_COPY = {
   potential_lead_handling_opportunity: {
     label: "Potential Lead-Handling Opportunity",
     message:
-      "Your answers suggest that part of your lead-response or follow-up process may benefit from improvement. HBOSB's AI Lead Conversion System could be worth exploring, but the appropriate solution depends on confirming your business needs, operating capacity, and technical requirements.",
+      "Your answers suggest that part of your lead-response or follow-up process may benefit from improvement. HBOSB's Lead Conversion System could be worth exploring, but the appropriate solution depends on confirming your business needs, operating capacity, and technical requirements.",
   },
   further_review_needed: {
     label: "Further Review Needed",

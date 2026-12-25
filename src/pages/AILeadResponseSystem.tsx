@@ -167,7 +167,7 @@ const AILeadResponseSystem = () => {
             >
               <motion.div variants={fadeUp}>
                 <span className="inline-flex items-center rounded-full px-4 py-1.5 text-sm font-medium bg-primary/10 text-primary border border-primary/20">
-                  AI Lead Conversion System
+                  Lead Conversion System
                 </span>
               </motion.div>
 
@@ -182,7 +182,7 @@ const AILeadResponseSystem = () => {
                 variants={fadeUp}
                 className="mt-6 text-lg text-navy-foreground/70 leading-relaxed max-w-3xl mx-auto"
               >
-                When inquiries come in, slow response, missed calls, inconsistent follow-up, and poor pipeline visibility can turn real opportunities into lost business. The AI Lead Conversion System gives service businesses a structured system for responding to new inquiries, recovering missed calls, following up consistently, tracking opportunities, and guiding prospects toward the appropriate next step.
+                When inquiries come in, slow response, missed calls, inconsistent follow-up, and poor pipeline visibility can turn real opportunities into lost business. The Lead Conversion System gives service businesses a structured system for responding to new inquiries, recovering missed calls, following up consistently, tracking opportunities, and guiding prospects toward the appropriate next step.
               </motion.p>
 
               <motion.p
@@ -261,7 +261,7 @@ const AILeadResponseSystem = () => {
               variants={fadeUp}
               className="text-center text-muted-foreground max-w-3xl mx-auto mt-10 leading-relaxed"
             >
-              Sometimes the missing piece is a reliable system for response, follow-up, tracking, and handoff. That is what the AI Lead Conversion System is designed to improve.
+              Sometimes the missing piece is a reliable system for response, follow-up, tracking, and handoff. That is what the Lead Conversion System is designed to improve.
             </motion.p>
           </div>
         </section>
@@ -293,7 +293,7 @@ const AILeadResponseSystem = () => {
               </h2>
               <div className="mt-6 space-y-4 text-lg text-muted-foreground leading-relaxed">
                 <p>
-                  The AI Lead Conversion System is designed for businesses that are already generating inquiries and need a more reliable way to respond to them, follow up with them, and keep track of them.
+                  The Lead Conversion System is designed for businesses that are already generating inquiries and need a more reliable way to respond to them, follow up with them, and keep track of them.
                 </p>
                 <p>
                   We build the system around the way your team handles inquiries. Depending on what fits, that can include lead intake, acknowledgments, routing, missed-call follow-up, or CRM tracking. We confirm the work in your proposal and include documented handoff and training.
@@ -409,7 +409,7 @@ const AILeadResponseSystem = () => {
               className="text-center max-w-3xl mx-auto mb-12"
             >
               <h2 className="section-title text-navy-foreground">
-                Is the AI Lead Conversion System a Good Fit?
+                Is the Lead Conversion System a Good Fit?
               </h2>
               <p className="section-subtitle mx-auto mt-4 !text-navy-foreground/70">
                 It is designed for businesses that already have real inbound opportunities and need those opportunities handled more reliably.
@@ -517,7 +517,7 @@ const AILeadResponseSystem = () => {
               className="text-center mb-14"
             >
               <h2 className="section-title text-navy-foreground">
-                AI Lead Conversion System FAQ
+                Lead Conversion System FAQ
               </h2>
             </motion.div>
 
