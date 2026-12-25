@@ -9,7 +9,11 @@ const bullets = [
   "An appropriate next step",
 ];
 
-const FinalCTASection = () => {
+interface FinalCTASectionProps {
+  homepageAssessmentCopy?: boolean;
+}
+
+const FinalCTASection = ({ homepageAssessmentCopy = false }: FinalCTASectionProps) => {
   return (
     <section className="py-20 bg-navy relative overflow-hidden">
       <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-primary/5 via-transparent to-primary/3 pointer-events-none" />
@@ -23,14 +27,18 @@ const FinalCTASection = () => {
           transition={{ duration: 0.5 }}
           className="max-w-3xl lg:max-w-5xl mx-auto text-center"
         >
-          <p className="text-primary font-medium mb-3">
-            When businesses operate smarter, they grow stronger.
-          </p>
+          {!homepageAssessmentCopy && (
+            <p className="text-primary font-medium mb-3">
+              When businesses operate smarter, they grow stronger.
+            </p>
+          )}
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-navy-foreground mb-4 lg:whitespace-nowrap">
             Find the Gaps in Your Lead-Handling Process
           </h2>
           <p className="text-lg text-navy-foreground/60 mb-8 max-w-xl mx-auto">
-            The complimentary AI Revenue System Assessment helps identify likely gaps in lead response, follow-up, tracking, and handoff, with initial findings and an appropriate next step.
+            {homepageAssessmentCopy
+              ? "Take the complimentary AI Revenue System Assessment to see where leads may be getting stuck and what to address first."
+              : "The complimentary AI Revenue System Assessment helps identify likely gaps in lead response, follow-up, tracking, and handoff, with initial findings and an appropriate next step."}
           </p>
 
           <ul className="mb-10 space-y-3 text-left max-w-md mx-auto">
