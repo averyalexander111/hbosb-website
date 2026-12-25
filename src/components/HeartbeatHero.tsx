@@ -1,5 +1,4 @@
 import React, { useState, useSyncExternalStore } from "react";
-import { motion } from "framer-motion";
 import { Zap, TrendingUp, Bot, Pause, Play, ArrowDown } from "lucide-react";
 import HeroNetwork from "./HeroNetwork";
 import { Link } from "react-router-dom";
@@ -17,11 +16,6 @@ const getServerReducedMotion = () => false;
 const HeartbeatHero = () => {
   const reducedMotion = useSyncExternalStore(subscribeReducedMotion, getReducedMotion, getServerReducedMotion);
   const [paused, setPaused] = useState(false);
-  // Under reduced motion, content renders immediately without entrance movement.
-  const enter = (delay: number, y = 20) =>
-    reducedMotion
-      ? { initial: false as const }
-      : { initial: { opacity: 0, y }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.6, delay } };
   return (
     <section className="relative flex items-center overflow-hidden bg-navy">
       {/* Gradient mesh background */}
@@ -48,23 +42,20 @@ const HeartbeatHero = () => {
 
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-16 sm:pt-32 sm:pb-20 relative z-10">
         <div className="max-w-3xl flex flex-col">
-          <motion.h1
-            {...enter(0)}
+          <h1
             className="order-1 text-5xl sm:text-6xl md:text-7xl font-extrabold tracking-tight leading-[1.1] text-navy-foreground"
           >
             Turn more of your leads into customers.
-          </motion.h1>
+          </h1>
 
-          <motion.p
-            {...enter(0.15)}
+          <p
             className="order-2 mt-5 sm:mt-6 text-lg sm:text-xl text-navy-foreground/70 max-w-2xl"
           >
             We help service businesses respond to new inquiries, follow up after missed calls, and see which leads need attention.
-          </motion.p>
+          </p>
 
           {/* CTAs */}
-          <motion.div
-            {...enter(0.45)}
+          <div
             className="order-3 sm:order-5 mt-5 sm:mt-10 flex flex-col sm:flex-row gap-3 sm:gap-4"
           >
             <Link
@@ -80,18 +71,16 @@ const HeartbeatHero = () => {
               See How an Inquiry Moves Through the System
               <ArrowDown className="h-4 w-4 shrink-0" aria-hidden="true" />
             </a>
-          </motion.div>
+          </div>
 
-          <motion.p
-            {...enter(0.22)}
+          <p
             className="order-5 sm:order-3 mt-4 sm:mt-3 text-base sm:text-lg text-navy-foreground/70 max-w-2xl"
           >
             Your team handles the conversations and decides what happens next.
-          </motion.p>
+          </p>
 
           {/* Benefit pills */}
-          <motion.div
-            {...enter(0.3)}
+          <div
             className="order-6 sm:order-4 mt-5 sm:mt-8 flex flex-col items-start sm:flex-row sm:flex-wrap gap-2 sm:gap-3"
           >
             {[
@@ -107,10 +96,9 @@ const HeartbeatHero = () => {
                 {item.label}
               </span>
             ))}
-          </motion.div>
+          </div>
 
-          <motion.div
-            {...enter(0.6, 0)}
+          <div
             className="order-4 sm:order-6 mt-4 sm:mt-6 flex w-full max-w-full items-center justify-between gap-6 sm:gap-4"
           >
             <p className="min-w-0 text-sm text-navy-foreground/60">
@@ -130,7 +118,7 @@ const HeartbeatHero = () => {
                 {paused ? <Play aria-hidden="true" /> : <Pause aria-hidden="true" />}
               </Button>
             )}
-          </motion.div>
+          </div>
         </div>
       </div>
     </section>
