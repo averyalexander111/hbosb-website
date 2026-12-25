@@ -29,7 +29,7 @@ const Index = () => {
       <SEOHead
         title="Lead Follow-Up for Service Businesses | Heartbeat of South Bay"
         description="Respond faster to new inquiries, follow up after missed calls, and track which leads need attention. Start with a free assessment from Heartbeat of South Bay."
-        ogTitle="Respond faster and follow up on the leads you already have."
+        ogTitle="Turn more of your leads into customers."
         ogDescription="See how Heartbeat of South Bay helps service businesses handle missed calls, follow up consistently, and keep track of each inquiry."
         canonicalUrl="https://heartbeatofsouthbay.com/"
       />
