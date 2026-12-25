@@ -44,7 +44,7 @@ const Index = () => {
         <Suspense fallback={<Loader />}><TestimonialsSection /></Suspense>
         <Suspense fallback={<Loader />}><FAQSection /></Suspense>
         <Suspense fallback={<Loader />}><FinalCTASection /></Suspense>
-        <Suspense fallback={<Loader />}><ConnectSection /></Suspense>
+        <Suspense fallback={<Loader />}><ConnectSection showSocial={false} /></Suspense>
       </main>
       <ScrollToTopButton />
       <HeartbeatFooter />

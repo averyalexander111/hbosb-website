@@ -1,5 +1,11 @@
 # Roadmap
 
+## Final visual refinement (preview only)
+- [x] Keep homepage social links in the footer only; preserve shared Contact section defaults on other pages
+- [x] Place homepage reassurance directly below phone actions; preserve wording, benefit pills, and animation controls
+- [x] Remove redundant Leads hero Contact note; preserve both buttons and approved terms
+- [x] Checked 390/430/768/1280 layouts, above-fold reassurance, destinations, one homepage social set, animation pause/play, shared legal defaults, protected-source parity and build OK; no live submissions or publication. Actual Safari/devices and live delivery not tested.
+
 ## Mobile finishing polish (preview only)
 - [x] Move phone back-to-top control into normal flow before footer; preserve floating desktop behavior
 - [x] Make scrolled mobile navigation opaque on Home and Leads only; stack homepage benefit pills evenly and use outcome-focused follow-up wording

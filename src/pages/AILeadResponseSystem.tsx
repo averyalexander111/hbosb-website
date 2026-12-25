@@ -211,9 +211,6 @@ const AILeadResponseSystem = () => {
                 </Link>
               </motion.div>
 
-              <motion.p variants={fadeUp} className="mt-6 text-sm text-navy-foreground/70 max-w-2xl mx-auto">
-                Already know what needs to change? Contact us to discuss where leads are getting stuck and what an implementation might involve.
-              </motion.p>
             </motion.div>
           </div>
         </section>

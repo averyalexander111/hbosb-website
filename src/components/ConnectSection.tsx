@@ -2,7 +2,7 @@ import React from "react";
 import { Facebook, Instagram, Mail, Phone } from "lucide-react";
 import ContactForm from "@/components/ContactForm";
 
-const ConnectSection = React.memo(() => {
+const ConnectSection = React.memo(({ showSocial = true }: { showSocial?: boolean }) => {
   return (
     <section
       id="consultation"
@@ -35,7 +35,7 @@ const ConnectSection = React.memo(() => {
               Get in Touch
             </h3>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div className={`grid grid-cols-1 md:grid-cols-2 ${showSocial ? "lg:grid-cols-4" : "lg:grid-cols-3"} gap-6`}>
               {/* Phone */}
               <div className="flex flex-col items-center text-center">
                 <div className="flex items-center space-x-2 mb-2">
@@ -66,7 +66,7 @@ const ConnectSection = React.memo(() => {
               </div>
 
               {/* Social Media */}
-              <div className="flex flex-col items-center text-center">
+              {showSocial && <div className="flex flex-col items-center text-center">
                 <h4 className="font-semibold mb-3 text-foreground">Social</h4>
                 <div className="flex space-x-4">
                   <a
@@ -103,7 +103,7 @@ const ConnectSection = React.memo(() => {
                     </svg>
                   </a>
                 </div>
-              </div>
+              </div>}
             </div>
           </div>
         </div>

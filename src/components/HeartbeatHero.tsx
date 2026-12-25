@@ -84,7 +84,7 @@ const HeartbeatHero = () => {
 
           <motion.p
             {...enter(0.22)}
-            className="order-4 sm:order-3 mt-4 sm:mt-3 text-base sm:text-lg text-navy-foreground/70 max-w-2xl"
+            className="order-5 sm:order-3 mt-4 sm:mt-3 text-base sm:text-lg text-navy-foreground/70 max-w-2xl"
           >
             Your team handles the conversations and decides what happens next.
           </motion.p>
@@ -92,7 +92,7 @@ const HeartbeatHero = () => {
           {/* Benefit pills */}
           <motion.div
             {...enter(0.3)}
-            className="order-5 sm:order-4 mt-5 sm:mt-8 flex flex-col items-start sm:flex-row sm:flex-wrap gap-2 sm:gap-3"
+            className="order-6 sm:order-4 mt-5 sm:mt-8 flex flex-col items-start sm:flex-row sm:flex-wrap gap-2 sm:gap-3"
           >
             {[
               { icon: Zap, label: "Improve lead capture" },
@@ -109,32 +109,29 @@ const HeartbeatHero = () => {
             ))}
           </motion.div>
 
-
-
+          <motion.div
+            {...enter(0.6, 0)}
+            className="order-4 sm:order-6 mt-4 sm:mt-6 flex w-fit sm:w-full max-w-full items-center gap-4 sm:justify-between"
+          >
+            <p className="min-w-0 text-sm text-navy-foreground/60">
+              Complimentary assessment · No commitment required
+            </p>
+            {!reducedMotion && (
+              <Button
+                type="button"
+                variant="outline"
+                size="icon"
+                onClick={() => setPaused((p) => !p)}
+                aria-pressed={paused}
+                aria-label={paused ? "Play background animation" : "Pause background animation"}
+                title={paused ? "Play background animation" : "Pause background animation"}
+                className="shrink-0 h-10 w-10 lg:h-9 lg:w-9 rounded-full border-navy-foreground/30 bg-navy/60 p-0 text-navy-foreground/80 hover:bg-navy-light hover:text-navy-foreground hover:border-navy-foreground/50 focus-visible:ring-primary focus-visible:ring-offset-navy"
+              >
+                {paused ? <Play aria-hidden="true" /> : <Pause aria-hidden="true" />}
+              </Button>
+            )}
+          </motion.div>
         </div>
-
-        <motion.div
-          {...enter(0.6, 0)}
-          className="mt-6 flex w-fit sm:w-full max-w-full items-center gap-4 sm:justify-between"
-        >
-          <p className="min-w-0 text-sm text-navy-foreground/60">
-            Complimentary assessment · No commitment required
-          </p>
-          {!reducedMotion && (
-            <Button
-              type="button"
-              variant="outline"
-              size="icon"
-              onClick={() => setPaused((p) => !p)}
-              aria-pressed={paused}
-              aria-label={paused ? "Play background animation" : "Pause background animation"}
-              title={paused ? "Play background animation" : "Pause background animation"}
-              className="shrink-0 h-10 w-10 lg:h-9 lg:w-9 rounded-full border-navy-foreground/30 bg-navy/60 p-0 text-navy-foreground/80 hover:bg-navy-light hover:text-navy-foreground hover:border-navy-foreground/50 focus-visible:ring-primary focus-visible:ring-offset-navy"
-            >
-              {paused ? <Play aria-hidden="true" /> : <Pause aria-hidden="true" />}
-            </Button>
-          )}
-        </motion.div>
       </div>
     </section>
   );
