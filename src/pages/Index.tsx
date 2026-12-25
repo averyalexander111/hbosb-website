@@ -33,7 +33,7 @@ const Index = () => {
         ogDescription="See how Heartbeat of South Bay helps service businesses handle missed calls, follow up consistently, and keep track of each inquiry."
         canonicalUrl="https://heartbeatofsouthbay.com/"
       />
-      <HeartbeatNavbar />
+      <HeartbeatNavbar opaqueMobile />
       <main className="balanced-copy">
         <HeartbeatHero />
         <Suspense fallback={<Loader />}><AILeadResponseSection /></Suspense>

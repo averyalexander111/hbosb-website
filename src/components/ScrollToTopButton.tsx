@@ -15,7 +15,19 @@ const ScrollToTopButton = () => {
   }, []);
 
   return (
-    <AnimatePresence>
+    <>
+      <div className="flex justify-center bg-background py-6 md:hidden">
+        <button
+          type="button"
+          onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+          className="inline-flex items-center gap-2 rounded-full bg-navy px-5 py-3 text-sm font-medium text-navy-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-4"
+          aria-label="Scroll to top"
+        >
+          Back to top
+          <ChevronUp size={18} aria-hidden="true" />
+        </button>
+      </div>
+      <AnimatePresence>
       {visible && (
         <motion.button
           initial={{ opacity: 0, y: 20 }}
@@ -23,13 +35,14 @@ const ScrollToTopButton = () => {
           exit={{ opacity: 0, y: 20 }}
           transition={{ duration: 0.25 }}
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-          className="fixed bottom-6 right-6 z-50 p-3 rounded-full bg-navy text-navy-foreground shadow-elegant hover:shadow-elegant-hover transition-shadow duration-300"
+          className="hidden md:inline-flex fixed bottom-6 right-6 z-50 p-3 rounded-full bg-navy text-navy-foreground shadow-elegant hover:shadow-elegant-hover transition-shadow duration-300"
           aria-label="Scroll to top"
         >
           <ChevronUp size={22} />
         </motion.button>
       )}
-    </AnimatePresence>
+      </AnimatePresence>
+    </>
   );
 };
 

@@ -1,5 +1,11 @@
 # Roadmap
 
+## Mobile finishing polish (preview only)
+- [x] Move phone back-to-top control into normal flow before footer; preserve floating desktop behavior
+- [x] Make scrolled mobile navigation opaque on Home and Leads only; stack homepage benefit pills evenly and use outcome-focused follow-up wording
+- [x] Shorten Leads opening paragraph, improve supporting contrast, and reduce phone top space; preserve destinations and commercial terms
+- [x] Verified settled 390/430/768/1280 screenshots, opaque mobile header, non-overlapping phone return-to-top and desktop floating control, CTA links, hero pause/play and walkthrough; no overflow/runtime errors; protected source unchanged and build OK. No external calls or publication. Actual Safari/devices and live delivery not tested.
+
 ## Founder-approved client example and assessment UX (draft only)
 - [x] Add anonymous client implementation after illustrative walkthrough; remove homepage-only technology carousel
 - [x] Reorder mobile hero actions, replace duplicate/ROI hero actions with walkthrough secondary link, retain navigation

@@ -92,11 +92,11 @@ const HeartbeatHero = () => {
           {/* Benefit pills */}
           <motion.div
             {...enter(0.3)}
-            className="order-5 sm:order-4 mt-5 sm:mt-8 flex flex-wrap gap-2 sm:gap-3"
+            className="order-5 sm:order-4 mt-5 sm:mt-8 flex flex-col items-start sm:flex-row sm:flex-wrap gap-2 sm:gap-3"
           >
             {[
               { icon: Zap, label: "Improve lead capture" },
-              { icon: Bot, label: "Automate follow-up" },
+              { icon: Bot, label: "Follow up consistently" },
               { icon: TrendingUp, label: "Improve pipeline visibility" },
             ].map((item) => (
               <span

@@ -144,10 +144,10 @@ const AILeadResponseSystem = () => {
           title="AI Lead Conversion System | Heartbeat of South Bay"
           description="A lead-response system scoped for your business, with a written implementation proposal, documented handoff and training, and optional ongoing support."
         />
-        <HeartbeatNavbar />
+        <HeartbeatNavbar opaqueMobile />
 
         {/* Hero — navy */}
-        <section className="relative overflow-hidden bg-navy pt-32 pb-20 md:pt-40 md:pb-24">
+        <section className="relative overflow-hidden bg-navy pt-28 pb-20 sm:pt-32 md:pt-40 md:pb-24">
           <NavySectionBg />
           <div
             className="absolute inset-0 opacity-[0.03] pointer-events-none"
@@ -182,12 +182,12 @@ const AILeadResponseSystem = () => {
                 variants={fadeUp}
                 className="mt-6 text-lg text-navy-foreground/70 leading-relaxed max-w-3xl mx-auto"
               >
-                When inquiries come in, slow response, missed calls, inconsistent follow-up, and poor pipeline visibility can turn real opportunities into lost business. The Lead Conversion System gives service businesses a structured system for responding to new inquiries, recovering missed calls, following up consistently, tracking opportunities, and guiding prospects toward the appropriate next step.
+                Respond to new inquiries, recover missed calls, follow up consistently, and track each lead through the appropriate next step.
               </motion.p>
 
               <motion.p
                 variants={fadeUp}
-                className="mt-4 text-base text-navy-foreground/50 leading-relaxed max-w-3xl mx-auto"
+                className="mt-4 text-base text-navy-foreground/70 leading-relaxed max-w-3xl mx-auto"
               >
                 No new ad campaign required. Start by improving how the opportunities you already generate are handled.
               </motion.p>
