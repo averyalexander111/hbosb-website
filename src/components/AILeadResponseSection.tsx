@@ -4,7 +4,7 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const AILeadResponseSection = () => (
-  <section className="bg-background py-12 sm:py-16" aria-labelledby="lead-system-heading">
+  <section className="bg-background pt-12 sm:pt-16" aria-labelledby="lead-system-heading">
     <div className="container mx-auto px-4 sm:px-6 lg:px-8">
       <motion.div
         initial={{ opacity: 0, y: 20 }}
@@ -15,7 +15,7 @@ const AILeadResponseSection = () => (
       >
         <div className="grid md:grid-cols-2 gap-6 md:gap-12 items-center">
           <div>
-            <p className="text-sm font-semibold text-navy-foreground/70 mb-3">Lead response and follow-up</p>
+            <p className="text-sm font-semibold text-[hsl(var(--signal))] mb-3">Lead response and follow-up</p>
             <h2 id="lead-system-heading" className="text-3xl lg:text-4xl font-bold text-navy-foreground leading-tight">
               AI Lead Conversion System
             </h2>
@@ -26,7 +26,7 @@ const AILeadResponseSection = () => (
             </p>
             <Link
               to="/leads"
-              className="group mt-5 inline-flex items-center gap-2 text-base font-semibold text-navy-foreground underline underline-offset-4 decoration-primary/60 hover:decoration-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-4 focus-visible:ring-offset-navy rounded-sm"
+              className="group mt-5 inline-flex items-center gap-2 text-base font-semibold text-navy-foreground underline decoration-2 underline-offset-4 decoration-primary hover:decoration-[hsl(var(--signal))] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-4 focus-visible:ring-offset-navy rounded-sm"
             >
               See How the System Works
               <ArrowRight className="h-4 w-4 transition-transform motion-reduce:transition-none group-hover:translate-x-1" aria-hidden="true" />
