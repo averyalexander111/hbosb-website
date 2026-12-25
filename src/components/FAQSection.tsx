@@ -12,10 +12,10 @@ const FAQSection = React.memo(() => {
   const faqs = [
     { question: "What is an AI Revenue System Assessment?", answer: "It’s a complimentary assessment of how your business receives, responds to, follows up with, and tracks inquiries. You’ll get initial findings on likely gaps and an appropriate next step. You can book an optional review to discuss your findings. No purchase is required." },
     { question: "What is the Lead Conversion System?", answer: "It helps service businesses respond to new inquiries, follow up after missed calls where that workflow is in scope, and see which leads need attention. We confirm the scope, price, and required operating costs in a written proposal. Implementation includes documented handoff and training. System Maintenance is optional." },
+    { question: "How much does implementation cost?", answer: "We price implementation based on what your business needs. Before you decide, you’ll get a written proposal that explains the work, the price, and any required software or operating costs." },
     { question: "Does this replace my staff?", answer: "No. HBOSB uses automation and AI to support repeatable parts of the process, such as intake, follow-up, routing, notifications, and tracking. Your team remains responsible for conversations, sales decisions, customer service, fulfillment, and situations that require human judgment." },
     { question: "How long does implementation take?", answer: "Timing is confirmed after we review scope, required access, lead sources, integrations, and dependencies. We do not quote a fixed timeline before that review." },
-    { question: "Do I need special software to use AI automation?", answer: "We can often work with tools your business already uses, including CRM, scheduling, and communication platforms. We confirm compatibility and identify any additional software, subscriptions, or usage costs during scope review." },
-    { question: "Can your systems integrate with my current tools?", answer: "Often, yes. We work with commonly used CRM, scheduling, and communication platforms. Which integrations are possible depends on what each platform supports, so we confirm compatibility during scope review before anything is promised." },
+    { question: "Can I keep using my current tools?", answer: "Often, yes. We can usually work with the CRM, scheduling, and communication tools you already use. We’ll confirm what’s compatible and flag any additional software, subscription, or usage costs before you decide." },
     { question: "What types of businesses do you work with?", answer: "We work with service-based businesses, multi-location teams, healthcare practices, professional services, and high-growth companies ready to scale their operations with AI." },
     { question: "How do you measure results?", answer: "We agree on the KPIs that matter to your business, then review the response, follow-up, booking, and outcome data your CRM and workflow tools make available. What can be measured depends on the supported stack and the data it exposes." },
     { question: "What data security measures do you use?", answer: "HBOSB follows least-privilege principles for sensitive technical access and avoids placing passwords, API secrets, private keys, authentication tokens, or sensitive client credentials in ordinary documentation. Additional security or compliance requirements are reviewed for the specific implementation." },
@@ -50,9 +50,6 @@ const FAQSection = React.memo(() => {
           <h2 className="section-title text-navy-foreground">
             Frequently Asked Questions
           </h2>
-          <p className="mt-4 text-lg text-navy-foreground/60 max-w-2xl mx-auto">
-            Everything you need to know about working with us.
-          </p>
         </motion.div>
 
         <div className="max-w-3xl mx-auto">
