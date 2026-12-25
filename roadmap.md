@@ -90,3 +90,7 @@
 - [x] Cohesive light homepage teaser, shorter assessment button labels, centered process CTA, contact-led alternative to public implementation booking
 - [x] Verify rendered mobile/desktop visuals, CTA inventory, protected motion, mocked assessment/contact flows, build/type and isolated diff
 - [ ] Founder review before operator release; no agent publication or provider changes
+
+## Homepage lead-system teaser card (preview only, not published)
+- [x] Wrap the AI Lead Conversion System teaser in a matching dark navy floating card with light text
+- [x] Verify 430/768/1440 rendering, /leads link, walkthrough and hero control, no overflow; build OK; do not publish
